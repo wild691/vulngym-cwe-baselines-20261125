@@ -1,0 +1,92 @@
+name: Gold Test 50-Pair JS/TS AC Static Baselines (CodeQL + Semgrep + Bearer)
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: Run shard 0 smoke (1 pair) or full 50 pairs (10 shards)
+        type: choice
+        required: true
+        default: full
+        options:
+          - smoke
+          - full
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      shards: ${{ steps.shards.outputs.shards }}
+      limit: ${{ steps.shards.outputs.limit }}
+    steps:
+      - id: shards
+        env:
+          RUN_SCOPE: ${{ inputs.scope }}
+        shell: bash
+        run: |
+          if [ "$RUN_SCOPE" = "smoke" ]; then
+            echo 'shards=[0]' >> "$GITHUB_OUTPUT"
+            echo 'limit=2' >> "$GITHUB_OUTPUT"
+          else
+            echo 'shards=[0,1,2,3,4,5,6,7,8,9]' >> "$GITHUB_OUTPUT"
+            echo 'limit=' >> "$GITHUB_OUTPUT"
+          fi
+
+  scan:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    name: AC50-Shard-${{ matrix.shard }}
+    env:
+      SEMGREP_SEND_METRICS: 'off'
+      SEMGREP_ENABLE_VERSION_CHECK: '0'
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install CodeQL 2.27.5 + Semgrep 1.186.0 + Bearer CLI
+        shell: bash
+        run: |
+          set -euo pipefail
+          # 1. CodeQL CLI 2.27.5 (exact SHA-256 locked)
+          curl --fail --location --retry 3 --output codeql.zip \
+            https://github.com/github/codeql-cli-binaries/releases/download/v2.27.5/codeql-linux64.zip
+          echo '9026c01f4aa4ccd66fe734c8fe037e7a03aecfe151f681760922c304dda14208  codeql.zip' | sha256sum --check
+          unzip -q codeql.zip -d tools
+          echo "$GITHUB_WORKSPACE/tools/codeql" >> "$GITHUB_PATH"
+
+          # 2. Semgrep CE 1.186.0
+          python -m pip install --disable-pip-version-check 'semgrep==1.186.0'
+
+          # 3. Bearer CLI (official open-source Linux binary)
+          curl -sfL https://raw.githubusercontent.com/Bearer/bearer/main/contrib/install.sh | sh -s -- -b "$GITHUB_WORKSPACE/tools/bin"
+          echo "$GITHUB_WORKSPACE/tools/bin" >> "$GITHUB_PATH"
+
+      - name: Download CodeQL JS queries pack (2.5.2)
+        run: codeql pack download codeql/javascript-queries@2.5.2
+
+      - name: Run 3 SAST tools on shard ${{ matrix.shard }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          EXTRA_ARGS=""
+          if [ -n "${{ needs.plan.outputs.limit }}" ]; then
+            EXTRA_ARGS="--limit ${{ needs.plan.outputs.limit }}"
+          fi
+          python ac_static_runner.py --tasks ac50_tasks.json --shard "${{ matrix.shard }}" $EXTRA_ARGS --out-dir static_results
+
+      - name: Upload shard JSON results
+        uses: actions/upload-artifact@v4
+        with:
+          name: ac50-static-shard-${{ matrix.shard }}
+          path: static_results/ac50_static_*.json
+          retention-days: 30
