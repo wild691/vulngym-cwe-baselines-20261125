@@ -1,0 +1,3484 @@
+[
+  {
+    "shard": 0,
+    "sample_id": "JSAC-0001_pre",
+    "pair_id": "JSAC-0001",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-G74Q-6G2F-874X",
+    "repo": "tinacms/tinacms",
+    "commit_sha": "c2c03c677f67b6fd3a2155d5227b9bf785b43288",
+    "l1_files": [
+      {
+        "rel_path": "packages/@tinacms/auth/src/index.ts",
+        "url": "https://raw.githubusercontent.com/tinacms/tinacms/c2c03c677f67b6fd3a2155d5227b9bf785b43288/packages/@tinacms/auth/src/index.ts",
+        "hygienized_sha256": "71f147f78777cca912337afef0839855c2936fcf5bb050e14a4ec9e95ac1b4e2",
+        "chars": 3790
+      },
+      {
+        "rel_path": "packages/@tinacms/cli/src/cmds/init/prompts/authProvider.ts",
+        "url": "https://raw.githubusercontent.com/tinacms/tinacms/c2c03c677f67b6fd3a2155d5227b9bf785b43288/packages/@tinacms/cli/src/cmds/init/prompts/authProvider.ts",
+        "hygienized_sha256": "ff5e9962c3463858b4dc208f8af39dd21ae68319e4247e801942a15a7d643420",
+        "chars": 3518
+      },
+      {
+        "rel_path": "packages/next-tinacms-azure/src/auth.ts",
+        "url": "https://raw.githubusercontent.com/tinacms/tinacms/c2c03c677f67b6fd3a2155d5227b9bf785b43288/packages/next-tinacms-azure/src/auth.ts",
+        "hygienized_sha256": "6d5e1e1c1461e0e06444b7669767205cdcd1eac8fa7330314f0cec98e696149b",
+        "chars": 1635
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/@tinacms/cli/src/cmds/init/prompts/askTinaCloudSetup.ts",
+        "url": "https://raw.githubusercontent.com/tinacms/tinacms/c2c03c677f67b6fd3a2155d5227b9bf785b43288/packages/@tinacms/cli/src/cmds/init/prompts/askTinaCloudSetup.ts",
+        "raw_sha256": "51e5c47f1b5d938027a60afd5c89fc5fc993e3af7c100ae22aa1e7e45716e759",
+        "chars": 1153
+      }
+    ]
+  },
+  {
+    "shard": 0,
+    "sample_id": "JSAC-0001_post",
+    "pair_id": "JSAC-0001",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-G74Q-6G2F-874X",
+    "repo": "tinacms/tinacms",
+    "commit_sha": "0a927a4f8d228dd05ee7ca4be32899bc190e73af",
+    "l1_files": [
+      {
+        "rel_path": "packages/@tinacms/auth/src/index.ts",
+        "url": "https://raw.githubusercontent.com/tinacms/tinacms/0a927a4f8d228dd05ee7ca4be32899bc190e73af/packages/@tinacms/auth/src/index.ts",
+        "hygienized_sha256": "6b5cf8bb51fb47781074e77a1e6e3ad413d646008088cad1e5e3e1527e0eb625",
+        "chars": 4526
+      },
+      {
+        "rel_path": "packages/@tinacms/cli/src/cmds/init/prompts/authProvider.ts",
+        "url": "https://raw.githubusercontent.com/tinacms/tinacms/0a927a4f8d228dd05ee7ca4be32899bc190e73af/packages/@tinacms/cli/src/cmds/init/prompts/authProvider.ts",
+        "hygienized_sha256": "df57f61b15af1d16d546836a47bd53871659d863406ee4945cc3457e6cfbd247",
+        "chars": 3562
+      },
+      {
+        "rel_path": "packages/next-tinacms-azure/src/auth.ts",
+        "url": "https://raw.githubusercontent.com/tinacms/tinacms/0a927a4f8d228dd05ee7ca4be32899bc190e73af/packages/next-tinacms-azure/src/auth.ts",
+        "hygienized_sha256": "83cedb50da7f15f6cef93cc4893c642075277a573a9116076577045a6794c417",
+        "chars": 1709
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/@tinacms/cli/src/cmds/init/prompts/askTinaCloudSetup.ts",
+        "url": "https://raw.githubusercontent.com/tinacms/tinacms/0a927a4f8d228dd05ee7ca4be32899bc190e73af/packages/@tinacms/cli/src/cmds/init/prompts/askTinaCloudSetup.ts",
+        "raw_sha256": "51e5c47f1b5d938027a60afd5c89fc5fc993e3af7c100ae22aa1e7e45716e759",
+        "chars": 1153
+      }
+    ]
+  },
+  {
+    "shard": 0,
+    "sample_id": "JSAC-0002_pre",
+    "pair_id": "JSAC-0002",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-22JM-H49P-29QW",
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "commit_sha": "0ff63772dae796f41578ace47f7c814f4d86fa24",
+    "l1_files": [
+      {
+        "rel_path": "src/experimental/tasks/interfaces.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/0ff63772dae796f41578ace47f7c814f4d86fa24/src/experimental/tasks/interfaces.ts",
+        "hygienized_sha256": "385140cf39aa35aa4129f7f7ee0ed3b1fbbb5f62c7eb1eec1c1cc95174a35200",
+        "chars": 10541
+      },
+      {
+        "rel_path": "src/experimental/tasks/stores/in-memory.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/0ff63772dae796f41578ace47f7c814f4d86fa24/src/experimental/tasks/stores/in-memory.ts",
+        "hygienized_sha256": "65a3c374aff88e257310697c8afe83362f650ccaf86fe12262a762f9547bbacc",
+        "chars": 10321
+      },
+      {
+        "rel_path": "src/shared/protocol.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/0ff63772dae796f41578ace47f7c814f4d86fa24/src/shared/protocol.ts",
+        "hygienized_sha256": "fa0d61d6dd5373e67918648e1ec4c70e1c618abe2bdbc6339f52226b1710ec0c",
+        "chars": 68568
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/server/auth/types.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/0ff63772dae796f41578ace47f7c814f4d86fa24/src/server/auth/types.ts",
+        "raw_sha256": "85dc87f89b6448dacca047ca7a82e2ccb6043ed7945cdbec00dc8804b7cd37d1",
+        "chars": 852
+      }
+    ]
+  },
+  {
+    "shard": 0,
+    "sample_id": "JSAC-0002_post",
+    "pair_id": "JSAC-0002",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-22JM-H49P-29QW",
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "commit_sha": "727075b5bbeb77fbea22041b36b72a73042160fa",
+    "l1_files": [
+      {
+        "rel_path": "src/experimental/tasks/interfaces.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/727075b5bbeb77fbea22041b36b72a73042160fa/src/experimental/tasks/interfaces.ts",
+        "hygienized_sha256": "be376ea97af77807e24748784b0d1a403a1c1cfc57009e038a93a6c8166d0f7e",
+        "chars": 10801
+      },
+      {
+        "rel_path": "src/experimental/tasks/stores/in-memory.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/727075b5bbeb77fbea22041b36b72a73042160fa/src/experimental/tasks/stores/in-memory.ts",
+        "hygienized_sha256": "0b78e34839865d411bf30f1de0651ef2f2cfb956bb13a429d6e481f315ea7ec3",
+        "chars": 11273
+      },
+      {
+        "rel_path": "src/shared/protocol.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/727075b5bbeb77fbea22041b36b72a73042160fa/src/shared/protocol.ts",
+        "hygienized_sha256": "f37054d01a0bfcba2030559d2ab875c04a72f238120a6604ab8bd8bb4bf353cb",
+        "chars": 70858
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/server/auth/types.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/727075b5bbeb77fbea22041b36b72a73042160fa/src/server/auth/types.ts",
+        "raw_sha256": "85dc87f89b6448dacca047ca7a82e2ccb6043ed7945cdbec00dc8804b7cd37d1",
+        "chars": 852
+      }
+    ]
+  },
+  {
+    "shard": 0,
+    "sample_id": "JSAC-0003_pre",
+    "pair_id": "JSAC-0003",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-RVQ5-WWQV-78PQ",
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "commit_sha": "6d8dbc6cb590edf766fcb66b636ca6b654e99c37",
+    "l1_files": [
+      {
+        "rel_path": "packages/middleware/express/src/auth/bearerAuth.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/6d8dbc6cb590edf766fcb66b636ca6b654e99c37/packages/middleware/express/src/auth/bearerAuth.ts",
+        "hygienized_sha256": "3ecc921e824099f666c6817ebc598298f5d8228853901591739cb35a0ef32527",
+        "chars": 2330
+      },
+      {
+        "rel_path": "packages/server/src/index.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/6d8dbc6cb590edf766fcb66b636ca6b654e99c37/packages/server/src/index.ts",
+        "hygienized_sha256": "a89d3eeba3f094b473b0d554c5d70ad8438e3b1f5125c66194e1e7c317f57136",
+        "chars": 6106
+      },
+      {
+        "rel_path": "packages/server/src/server/middleware/bearerAuth.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/6d8dbc6cb590edf766fcb66b636ca6b654e99c37/packages/server/src/server/middleware/bearerAuth.ts",
+        "hygienized_sha256": "bfd2579a3d69ae88c173fcf48e86d09bf7c7ebedca8de1df234a517f13f70022",
+        "chars": 10078
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/server/src/server/middleware/hostHeaderValidation.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/6d8dbc6cb590edf766fcb66b636ca6b654e99c37/packages/server/src/server/middleware/hostHeaderValidation.ts",
+        "raw_sha256": "ce9bf2e51539d01da81ca995900db2e9c7351d07295ae0adec6708339eaa441e",
+        "chars": 2361
+      },
+      {
+        "rel_path": "packages/server/src/server/middleware/oauthMetadata.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/6d8dbc6cb590edf766fcb66b636ca6b654e99c37/packages/server/src/server/middleware/oauthMetadata.ts",
+        "raw_sha256": "abf3379c3ec8cad586075a9e65f36a33d6105acf1f341639c226a256bec70a70",
+        "chars": 8238
+      },
+      {
+        "rel_path": "packages/server/src/server/middleware/originValidation.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/6d8dbc6cb590edf766fcb66b636ca6b654e99c37/packages/server/src/server/middleware/originValidation.ts",
+        "raw_sha256": "ca3b4766c76d23b2a80efc89bb20ecc152b11dbaf191b2b615edec0913dd09ba",
+        "chars": 4470
+      }
+    ]
+  },
+  {
+    "shard": 0,
+    "sample_id": "JSAC-0003_post",
+    "pair_id": "JSAC-0003",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-RVQ5-WWQV-78PQ",
+    "repo": "modelcontextprotocol/typescript-sdk",
+    "commit_sha": "40f8f4e229d963cd7fd2890bda2aeebe7005299a",
+    "l1_files": [
+      {
+        "rel_path": "packages/middleware/express/src/auth/bearerAuth.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/40f8f4e229d963cd7fd2890bda2aeebe7005299a/packages/middleware/express/src/auth/bearerAuth.ts",
+        "hygienized_sha256": "cd82a6b1326ac9d15c8f9e0a00f1ee09c7eb5accb45f0dfca1f2908b596aeec5",
+        "chars": 2380
+      },
+      {
+        "rel_path": "packages/server/src/index.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/40f8f4e229d963cd7fd2890bda2aeebe7005299a/packages/server/src/index.ts",
+        "hygienized_sha256": "0b83c5270d75e36927c2614de08d298c6cbc961dd2ab87ffaa98c51d20669509",
+        "chars": 6132
+      },
+      {
+        "rel_path": "packages/server/src/server/middleware/bearerAuth.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/40f8f4e229d963cd7fd2890bda2aeebe7005299a/packages/server/src/server/middleware/bearerAuth.ts",
+        "hygienized_sha256": "e0400804e9526f1a89031a3f1b2fbeb65c76d9995be5e97a79526657660e109a",
+        "chars": 12080
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/server/src/server/middleware/hostHeaderValidation.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/40f8f4e229d963cd7fd2890bda2aeebe7005299a/packages/server/src/server/middleware/hostHeaderValidation.ts",
+        "raw_sha256": "ce9bf2e51539d01da81ca995900db2e9c7351d07295ae0adec6708339eaa441e",
+        "chars": 2361
+      },
+      {
+        "rel_path": "packages/server/src/server/middleware/oauthMetadata.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/40f8f4e229d963cd7fd2890bda2aeebe7005299a/packages/server/src/server/middleware/oauthMetadata.ts",
+        "raw_sha256": "abf3379c3ec8cad586075a9e65f36a33d6105acf1f341639c226a256bec70a70",
+        "chars": 8238
+      },
+      {
+        "rel_path": "packages/server/src/server/middleware/originValidation.ts",
+        "url": "https://raw.githubusercontent.com/modelcontextprotocol/typescript-sdk/40f8f4e229d963cd7fd2890bda2aeebe7005299a/packages/server/src/server/middleware/originValidation.ts",
+        "raw_sha256": "ca3b4766c76d23b2a80efc89bb20ecc152b11dbaf191b2b615edec0913dd09ba",
+        "chars": 4470
+      }
+    ]
+  },
+  {
+    "shard": 0,
+    "sample_id": "JSAC-0004_pre",
+    "pair_id": "JSAC-0004",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-WR5R-WQP2-X4FH",
+    "repo": "apostrophecms/apostrophe",
+    "commit_sha": "252635917446ec9b30c895181490220cab1fed26",
+    "l1_files": [
+      {
+        "rel_path": "packages/apostrophe/modules/@apostrophecms/page/index.js",
+        "url": "https://raw.githubusercontent.com/apostrophecms/apostrophe/252635917446ec9b30c895181490220cab1fed26/packages/apostrophe/modules/@apostrophecms/page/index.js",
+        "hygienized_sha256": "3be7fdecc50576d2cb2a8c98851cad9abd3c6b74537c8e08d86831bc2bc3731c",
+        "chars": 132717
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/apostrophe/modules/@apostrophecms/page/lib/legacy-migrations.js",
+        "url": "https://raw.githubusercontent.com/apostrophecms/apostrophe/252635917446ec9b30c895181490220cab1fed26/packages/apostrophe/modules/@apostrophecms/page/lib/legacy-migrations.js",
+        "raw_sha256": "6ab4f03d96154240cf1d408f266461450645ec075e22bd86167faa17f8307344",
+        "chars": 2538
+      }
+    ]
+  },
+  {
+    "shard": 0,
+    "sample_id": "JSAC-0004_post",
+    "pair_id": "JSAC-0004",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-WR5R-WQP2-X4FH",
+    "repo": "apostrophecms/apostrophe",
+    "commit_sha": "d50c6ad61b9c1788958752358f1fca714cc8368c",
+    "l1_files": [
+      {
+        "rel_path": "packages/apostrophe/modules/@apostrophecms/page/index.js",
+        "url": "https://raw.githubusercontent.com/apostrophecms/apostrophe/d50c6ad61b9c1788958752358f1fca714cc8368c/packages/apostrophe/modules/@apostrophecms/page/index.js",
+        "hygienized_sha256": "3839c87f9ca69b804720e26386f1496d32ce39598d9958b10438a9a38067b0fb",
+        "chars": 133772
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/apostrophe/modules/@apostrophecms/page/lib/legacy-migrations.js",
+        "url": "https://raw.githubusercontent.com/apostrophecms/apostrophe/d50c6ad61b9c1788958752358f1fca714cc8368c/packages/apostrophe/modules/@apostrophecms/page/lib/legacy-migrations.js",
+        "raw_sha256": "6ab4f03d96154240cf1d408f266461450645ec075e22bd86167faa17f8307344",
+        "chars": 2538
+      }
+    ]
+  },
+  {
+    "shard": 0,
+    "sample_id": "JSAC-0005_pre",
+    "pair_id": "JSAC-0005",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-XHQ9-58FW-859P",
+    "repo": "apostrophecms/apostrophe",
+    "commit_sha": "6a89bdb7acdb2e1e9bf1429961a6ba7f99410481",
+    "l1_files": [
+      {
+        "rel_path": "packages/apostrophe/modules/@apostrophecms/page/index.js",
+        "url": "https://raw.githubusercontent.com/apostrophecms/apostrophe/6a89bdb7acdb2e1e9bf1429961a6ba7f99410481/packages/apostrophe/modules/@apostrophecms/page/index.js",
+        "hygienized_sha256": "5f5db1b292415c5809fca13a96b7447322e7198fea205b601c0551717a277b38",
+        "chars": 132641
+      },
+      {
+        "rel_path": "packages/apostrophe/modules/@apostrophecms/piece-type/index.js",
+        "url": "https://raw.githubusercontent.com/apostrophecms/apostrophe/6a89bdb7acdb2e1e9bf1429961a6ba7f99410481/packages/apostrophe/modules/@apostrophecms/piece-type/index.js",
+        "hygienized_sha256": "5971e6bca1b890ffff14b2189a2ea46f4e7040caa03be9483bb64fbd5d8cff57",
+        "chars": 53672
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/apostrophe/modules/@apostrophecms/page/lib/legacy-migrations.js",
+        "url": "https://raw.githubusercontent.com/apostrophecms/apostrophe/6a89bdb7acdb2e1e9bf1429961a6ba7f99410481/packages/apostrophe/modules/@apostrophecms/page/lib/legacy-migrations.js",
+        "raw_sha256": "6ab4f03d96154240cf1d408f266461450645ec075e22bd86167faa17f8307344",
+        "chars": 2538
+      }
+    ]
+  },
+  {
+    "shard": 0,
+    "sample_id": "JSAC-0005_post",
+    "pair_id": "JSAC-0005",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-XHQ9-58FW-859P",
+    "repo": "apostrophecms/apostrophe",
+    "commit_sha": "00d472804bb622df36a761b6f2cf2b33b2d4ce80",
+    "l1_files": [
+      {
+        "rel_path": "packages/apostrophe/modules/@apostrophecms/page/index.js",
+        "url": "https://raw.githubusercontent.com/apostrophecms/apostrophe/00d472804bb622df36a761b6f2cf2b33b2d4ce80/packages/apostrophe/modules/@apostrophecms/page/index.js",
+        "hygienized_sha256": "3be7fdecc50576d2cb2a8c98851cad9abd3c6b74537c8e08d86831bc2bc3731c",
+        "chars": 132717
+      },
+      {
+        "rel_path": "packages/apostrophe/modules/@apostrophecms/piece-type/index.js",
+        "url": "https://raw.githubusercontent.com/apostrophecms/apostrophe/00d472804bb622df36a761b6f2cf2b33b2d4ce80/packages/apostrophe/modules/@apostrophecms/piece-type/index.js",
+        "hygienized_sha256": "88e52528fd32f943f014aea0488274749e2cda54abdecb8d45d4ecaad7184127",
+        "chars": 53722
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/apostrophe/modules/@apostrophecms/page/lib/legacy-migrations.js",
+        "url": "https://raw.githubusercontent.com/apostrophecms/apostrophe/00d472804bb622df36a761b6f2cf2b33b2d4ce80/packages/apostrophe/modules/@apostrophecms/page/lib/legacy-migrations.js",
+        "raw_sha256": "6ab4f03d96154240cf1d408f266461450645ec075e22bd86167faa17f8307344",
+        "chars": 2538
+      }
+    ]
+  },
+  {
+    "shard": 1,
+    "sample_id": "JSAC-0006_pre",
+    "pair_id": "JSAC-0006",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-P9X3-W98F-7J3Q",
+    "repo": "nocodb/nocodb",
+    "commit_sha": "dfbe836577354ba780563a5cf8cb50bfc61a203e",
+    "l1_files": [
+      {
+        "rel_path": "packages/nocodb/src/controllers/internal/modules/McpGet.operations.ts",
+        "url": "https://raw.githubusercontent.com/nocodb/nocodb/dfbe836577354ba780563a5cf8cb50bfc61a203e/packages/nocodb/src/controllers/internal/modules/McpGet.operations.ts",
+        "hygienized_sha256": "6142f0148ae53c86d30c81364907c4f57c6b16d3603c747c88f3ed7fb93c6a2e",
+        "chars": 1180
+      },
+      {
+        "rel_path": "packages/nocodb/src/controllers/internal/modules/McpPost.operations.ts",
+        "url": "https://raw.githubusercontent.com/nocodb/nocodb/dfbe836577354ba780563a5cf8cb50bfc61a203e/packages/nocodb/src/controllers/internal/modules/McpPost.operations.ts",
+        "hygienized_sha256": "f87a26f29206a84002852b836f434938bed0776da8925d35798da85be364e93b",
+        "chars": 1290
+      },
+      {
+        "rel_path": "packages/nocodb/src/services/mcp.service.ts",
+        "url": "https://raw.githubusercontent.com/nocodb/nocodb/dfbe836577354ba780563a5cf8cb50bfc61a203e/packages/nocodb/src/services/mcp.service.ts",
+        "hygienized_sha256": "794788aba81bfc358a247534915bb2482a889713b9a779baf590b8ab9ccb0dae",
+        "chars": 3904
+      }
+    ],
+    "l2_files": []
+  },
+  {
+    "shard": 1,
+    "sample_id": "JSAC-0006_post",
+    "pair_id": "JSAC-0006",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-P9X3-W98F-7J3Q",
+    "repo": "nocodb/nocodb",
+    "commit_sha": "4e736ee40951c7b4f9760f372780e0712c44b9dd",
+    "l1_files": [
+      {
+        "rel_path": "packages/nocodb/src/controllers/internal/modules/McpGet.operations.ts",
+        "url": "https://raw.githubusercontent.com/nocodb/nocodb/4e736ee40951c7b4f9760f372780e0712c44b9dd/packages/nocodb/src/controllers/internal/modules/McpGet.operations.ts",
+        "hygienized_sha256": "3f03aaa7b7b8abf7f308f42419d0b29850b6faa5d78d9e6b56ff51557fbbcdce",
+        "chars": 1185
+      },
+      {
+        "rel_path": "packages/nocodb/src/controllers/internal/modules/McpPost.operations.ts",
+        "url": "https://raw.githubusercontent.com/nocodb/nocodb/4e736ee40951c7b4f9760f372780e0712c44b9dd/packages/nocodb/src/controllers/internal/modules/McpPost.operations.ts",
+        "hygienized_sha256": "d84cf9fe0fd4e69f9310541372bfe543397961a21dbfc4b92255209f5dfe20c8",
+        "chars": 1310
+      },
+      {
+        "rel_path": "packages/nocodb/src/services/mcp.service.ts",
+        "url": "https://raw.githubusercontent.com/nocodb/nocodb/4e736ee40951c7b4f9760f372780e0712c44b9dd/packages/nocodb/src/services/mcp.service.ts",
+        "hygienized_sha256": "2b5c67c3ebf476659ab1915d728b1b86f8b0a94b3f78946adbf6bc750c5da5a0",
+        "chars": 4339
+      }
+    ],
+    "l2_files": []
+  },
+  {
+    "shard": 1,
+    "sample_id": "JSAC-0007_pre",
+    "pair_id": "JSAC-0007",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-FQ4H-M3C8-8M2V",
+    "repo": "nocodb/nocodb",
+    "commit_sha": "a0ce1eb324195369e9a8ec34b401c35de0fcc32f",
+    "l1_files": [
+      {
+        "rel_path": "packages/nocodb/src/lib/db/sql-data-mapper/lib/sql/BaseModelSqlv2.ts",
+        "url": "https://raw.githubusercontent.com/nocodb/nocodb/a0ce1eb324195369e9a8ec34b401c35de0fcc32f/packages/nocodb/src/lib/db/sql-data-mapper/lib/sql/BaseModelSqlv2.ts",
+        "hygienized_sha256": "ddae5292af99f88acfbbb4fbc9eee14df045bb0deb8350f3047f0fac2e9380ca",
+        "chars": 68123
+      },
+      {
+        "rel_path": "packages/nocodb/src/lib/meta/helpers/webhookHelpers.ts",
+        "url": "https://raw.githubusercontent.com/nocodb/nocodb/a0ce1eb324195369e9a8ec34b401c35de0fcc32f/packages/nocodb/src/lib/meta/helpers/webhookHelpers.ts",
+        "hygienized_sha256": "10861512173bcc065aa9ba939ef2f27dcd5660aedeb9cc1e62c43b4d2aa0116d",
+        "chars": 8945
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/nocodb/src/lib/db/sql-data-mapper/index.ts",
+        "url": "https://raw.githubusercontent.com/nocodb/nocodb/a0ce1eb324195369e9a8ec34b401c35de0fcc32f/packages/nocodb/src/lib/db/sql-data-mapper/index.ts",
+        "raw_sha256": "423de8a0729f6930caf59d486b7b673b43d37cb056aa79ad59569e4fb0e1ad5a",
+        "chars": 1054
+      }
+    ]
+  },
+  {
+    "shard": 1,
+    "sample_id": "JSAC-0007_post",
+    "pair_id": "JSAC-0007",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-FQ4H-M3C8-8M2V",
+    "repo": "nocodb/nocodb",
+    "commit_sha": "269a19c2ad89a0e8a7596498e3806ff2ec1040c2",
+    "l1_files": [
+      {
+        "rel_path": "packages/nocodb/src/lib/db/sql-data-mapper/lib/sql/BaseModelSqlv2.ts",
+        "url": "https://raw.githubusercontent.com/nocodb/nocodb/269a19c2ad89a0e8a7596498e3806ff2ec1040c2/packages/nocodb/src/lib/db/sql-data-mapper/lib/sql/BaseModelSqlv2.ts",
+        "hygienized_sha256": "bae6b906b72712e3051ae1eeab65dbaf66ff4329e221c3e7346c5a5b39dc0245",
+        "chars": 68084
+      },
+      {
+        "rel_path": "packages/nocodb/src/lib/meta/helpers/webhookHelpers.ts",
+        "url": "https://raw.githubusercontent.com/nocodb/nocodb/269a19c2ad89a0e8a7596498e3806ff2ec1040c2/packages/nocodb/src/lib/meta/helpers/webhookHelpers.ts",
+        "hygienized_sha256": "6dd8d89199be987d574107e9e04ddb0fb16800e61442086441fb15c53e9c794e",
+        "chars": 8194
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/nocodb/src/lib/db/sql-data-mapper/index.ts",
+        "url": "https://raw.githubusercontent.com/nocodb/nocodb/269a19c2ad89a0e8a7596498e3806ff2ec1040c2/packages/nocodb/src/lib/db/sql-data-mapper/index.ts",
+        "raw_sha256": "423de8a0729f6930caf59d486b7b673b43d37cb056aa79ad59569e4fb0e1ad5a",
+        "chars": 1054
+      }
+    ]
+  },
+  {
+    "shard": 1,
+    "sample_id": "JSAC-0008_pre",
+    "pair_id": "JSAC-0008",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-8CW6-53M5-4932",
+    "repo": "withstudiocms/studiocms",
+    "commit_sha": "c68668b0a83341dd6cbdc378e1673017afef1d73",
+    "l1_files": [
+      {
+        "rel_path": "packages/studiocms/frontend/middleware/index.ts",
+        "url": "https://raw.githubusercontent.com/withstudiocms/studiocms/c68668b0a83341dd6cbdc378e1673017afef1d73/packages/studiocms/frontend/middleware/index.ts",
+        "hygienized_sha256": "6d3bc2a446d5141d9b6ce2cdbbdd1ea12637d2ec516ac2cd9e8bbd66c6cbbb10",
+        "chars": 6488
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/studiocms/frontend/middleware/utils.ts",
+        "url": "https://raw.githubusercontent.com/withstudiocms/studiocms/c68668b0a83341dd6cbdc378e1673017afef1d73/packages/studiocms/frontend/middleware/utils.ts",
+        "raw_sha256": "cffad68ea4d0a733b83cff2609ce8f5444665dc534ac134e32a52086b1c1c931",
+        "chars": 7089
+      }
+    ]
+  },
+  {
+    "shard": 1,
+    "sample_id": "JSAC-0008_post",
+    "pair_id": "JSAC-0008",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-8CW6-53M5-4932",
+    "repo": "withstudiocms/studiocms",
+    "commit_sha": "efc10bee20db090fdd75463622c30dda390c50ad",
+    "l1_files": [
+      {
+        "rel_path": "packages/studiocms/frontend/middleware/_authmap.ts",
+        "url": "https://raw.githubusercontent.com/withstudiocms/studiocms/efc10bee20db090fdd75463622c30dda390c50ad/packages/studiocms/frontend/middleware/_authmap.ts",
+        "hygienized_sha256": "c1c5451065118967350eea52382af8dbe0a984e084483186cea83e0928936bfc",
+        "chars": 1717
+      },
+      {
+        "rel_path": "packages/studiocms/frontend/middleware/index.ts",
+        "url": "https://raw.githubusercontent.com/withstudiocms/studiocms/efc10bee20db090fdd75463622c30dda390c50ad/packages/studiocms/frontend/middleware/index.ts",
+        "hygienized_sha256": "e750e9042d44573f646baec1204edadc717fb1f215b837ec93ccf54411308047",
+        "chars": 8106
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/studiocms/frontend/middleware/utils.ts",
+        "url": "https://raw.githubusercontent.com/withstudiocms/studiocms/efc10bee20db090fdd75463622c30dda390c50ad/packages/studiocms/frontend/middleware/utils.ts",
+        "raw_sha256": "cffad68ea4d0a733b83cff2609ce8f5444665dc534ac134e32a52086b1c1c931",
+        "chars": 7089
+      }
+    ]
+  },
+  {
+    "shard": 1,
+    "sample_id": "JSAC-0009_pre",
+    "pair_id": "JSAC-0009",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-XVF4-CH4Q-2M24",
+    "repo": "withstudiocms/studiocms",
+    "commit_sha": "9769cc160b06296b1a060389661061daa71ed231",
+    "l1_files": [
+      {
+        "rel_path": "packages/studiocms/frontend/pages/studiocms_api/_handlers/rest-api/v1/secure.ts",
+        "url": "https://raw.githubusercontent.com/withstudiocms/studiocms/9769cc160b06296b1a060389661061daa71ed231/packages/studiocms/frontend/pages/studiocms_api/_handlers/rest-api/v1/secure.ts",
+        "hygienized_sha256": "52997544c200d77a271e5dc65f6ba98f4d7f05932de1c82b0b680815e300798e",
+        "chars": 49007
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/studiocms/frontend/pages/studiocms_api/_middleware/restApi.ts",
+        "url": "https://raw.githubusercontent.com/withstudiocms/studiocms/9769cc160b06296b1a060389661061daa71ed231/packages/studiocms/frontend/pages/studiocms_api/_middleware/restApi.ts",
+        "raw_sha256": "5e5b1720cbd1e6bc79f0084ba07067581d577b5bc15f51a2a3afbd6d58b67735",
+        "chars": 2080
+      }
+    ]
+  },
+  {
+    "shard": 1,
+    "sample_id": "JSAC-0009_post",
+    "pair_id": "JSAC-0009",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-XVF4-CH4Q-2M24",
+    "repo": "withstudiocms/studiocms",
+    "commit_sha": "aebe8bcb3618bb07c6753e3f5c982c1fe6adea64",
+    "l1_files": [
+      {
+        "rel_path": "packages/studiocms/frontend/pages/studiocms_api/_handlers/rest-api/v1/secure.ts",
+        "url": "https://raw.githubusercontent.com/withstudiocms/studiocms/aebe8bcb3618bb07c6753e3f5c982c1fe6adea64/packages/studiocms/frontend/pages/studiocms_api/_handlers/rest-api/v1/secure.ts",
+        "hygienized_sha256": "3144b9012be030aba1bd79bf54a057f48b57012345d0a47b67dd3db488ee429b",
+        "chars": 49231
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/studiocms/frontend/pages/studiocms_api/_middleware/restApi.ts",
+        "url": "https://raw.githubusercontent.com/withstudiocms/studiocms/aebe8bcb3618bb07c6753e3f5c982c1fe6adea64/packages/studiocms/frontend/pages/studiocms_api/_middleware/restApi.ts",
+        "raw_sha256": "5e5b1720cbd1e6bc79f0084ba07067581d577b5bc15f51a2a3afbd6d58b67735",
+        "chars": 2080
+      }
+    ]
+  },
+  {
+    "shard": 1,
+    "sample_id": "JSAC-0010_pre",
+    "pair_id": "JSAC-0010",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-5FFH-6F9Q-5HHR",
+    "repo": "Unleash/unleash",
+    "commit_sha": "b38bf1ec4b8c6fd8d82396fa73e7086ad1815826",
+    "l1_files": [
+      {
+        "rel_path": "src/lib/features/feature-toggle/feature-toggle-service.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/b38bf1ec4b8c6fd8d82396fa73e7086ad1815826/src/lib/features/feature-toggle/feature-toggle-service.ts",
+        "hygienized_sha256": "3b0e3cbf7d678db357bdd9c059f51257560f771f611ade469b9964e2ee772a7e",
+        "chars": 84186
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/lib/features/change-request-access-service/change-request-access-read-model.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/b38bf1ec4b8c6fd8d82396fa73e7086ad1815826/src/lib/features/change-request-access-service/change-request-access-read-model.ts",
+        "raw_sha256": "40f8531ef0c4ec6a2a57e6b01e8cba82279476a8e94378030dc18e32b45fd875",
+        "chars": 523
+      },
+      {
+        "rel_path": "src/lib/features/dependent-features/dependent-features-service.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/b38bf1ec4b8c6fd8d82396fa73e7086ad1815826/src/lib/features/dependent-features/dependent-features-service.ts",
+        "raw_sha256": "a53dd17fac6f8c7852c6c09b042362012ad10144b5f7f78a4393d70303cf0299",
+        "chars": 8992
+      },
+      {
+        "rel_path": "src/lib/features/events/event-service.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/b38bf1ec4b8c6fd8d82396fa73e7086ad1815826/src/lib/features/events/event-service.ts",
+        "raw_sha256": "3837728d6a86a843fd31859d1c2ba4e28acda3cd98f294c77b1eb4c4d84d47fe",
+        "chars": 9430
+      }
+    ]
+  },
+  {
+    "shard": 1,
+    "sample_id": "JSAC-0010_post",
+    "pair_id": "JSAC-0010",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-5FFH-6F9Q-5HHR",
+    "repo": "Unleash/unleash",
+    "commit_sha": "43e8db37b846921c8a94db58b44935ecbd15d9d1",
+    "l1_files": [
+      {
+        "rel_path": "src/lib/features/feature-toggle/feature-toggle-service.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/43e8db37b846921c8a94db58b44935ecbd15d9d1/src/lib/features/feature-toggle/feature-toggle-service.ts",
+        "hygienized_sha256": "5089ec6eb7691e89133f8ba4ba5bee63748ebfe54483f2f442ad0ea6faad70a2",
+        "chars": 84500
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/lib/features/change-request-access-service/change-request-access-read-model.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/43e8db37b846921c8a94db58b44935ecbd15d9d1/src/lib/features/change-request-access-service/change-request-access-read-model.ts",
+        "raw_sha256": "40f8531ef0c4ec6a2a57e6b01e8cba82279476a8e94378030dc18e32b45fd875",
+        "chars": 523
+      },
+      {
+        "rel_path": "src/lib/features/dependent-features/dependent-features-service.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/43e8db37b846921c8a94db58b44935ecbd15d9d1/src/lib/features/dependent-features/dependent-features-service.ts",
+        "raw_sha256": "a53dd17fac6f8c7852c6c09b042362012ad10144b5f7f78a4393d70303cf0299",
+        "chars": 8992
+      },
+      {
+        "rel_path": "src/lib/features/events/event-service.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/43e8db37b846921c8a94db58b44935ecbd15d9d1/src/lib/features/events/event-service.ts",
+        "raw_sha256": "3837728d6a86a843fd31859d1c2ba4e28acda3cd98f294c77b1eb4c4d84d47fe",
+        "chars": 9430
+      }
+    ]
+  },
+  {
+    "shard": 2,
+    "sample_id": "JSAC-0011_pre",
+    "pair_id": "JSAC-0011",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-72H8-WP98-7HCH",
+    "repo": "Unleash/unleash",
+    "commit_sha": "7372d7ae746726ffa2fd39cb4142118b2ba955a9",
+    "l1_files": [
+      {
+        "rel_path": "src/lib/features/feature-toggle/feature-toggle-service.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/7372d7ae746726ffa2fd39cb4142118b2ba955a9/src/lib/features/feature-toggle/feature-toggle-service.ts",
+        "hygienized_sha256": "b30709ce19277bff5a1e871b85c4c778652974db11ea22313036abed3887921a",
+        "chars": 82406
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/lib/features/change-request-access-service/change-request-access-read-model.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/7372d7ae746726ffa2fd39cb4142118b2ba955a9/src/lib/features/change-request-access-service/change-request-access-read-model.ts",
+        "raw_sha256": "40f8531ef0c4ec6a2a57e6b01e8cba82279476a8e94378030dc18e32b45fd875",
+        "chars": 523
+      },
+      {
+        "rel_path": "src/lib/features/dependent-features/dependent-features-service.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/7372d7ae746726ffa2fd39cb4142118b2ba955a9/src/lib/features/dependent-features/dependent-features-service.ts",
+        "raw_sha256": "a53dd17fac6f8c7852c6c09b042362012ad10144b5f7f78a4393d70303cf0299",
+        "chars": 8992
+      },
+      {
+        "rel_path": "src/lib/features/events/event-service.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/7372d7ae746726ffa2fd39cb4142118b2ba955a9/src/lib/features/events/event-service.ts",
+        "raw_sha256": "3837728d6a86a843fd31859d1c2ba4e28acda3cd98f294c77b1eb4c4d84d47fe",
+        "chars": 9430
+      }
+    ]
+  },
+  {
+    "shard": 2,
+    "sample_id": "JSAC-0011_post",
+    "pair_id": "JSAC-0011",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-72H8-WP98-7HCH",
+    "repo": "Unleash/unleash",
+    "commit_sha": "7bb2829fc40791aa478e8ffca149c11b0f9cb05a",
+    "l1_files": [
+      {
+        "rel_path": "src/lib/features/feature-toggle/feature-toggle-service.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/7bb2829fc40791aa478e8ffca149c11b0f9cb05a/src/lib/features/feature-toggle/feature-toggle-service.ts",
+        "hygienized_sha256": "7111398f56b3868463c020fff1eb1a13f3e4640017084056814185785a70d104",
+        "chars": 82528
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/lib/features/change-request-access-service/change-request-access-read-model.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/7bb2829fc40791aa478e8ffca149c11b0f9cb05a/src/lib/features/change-request-access-service/change-request-access-read-model.ts",
+        "raw_sha256": "40f8531ef0c4ec6a2a57e6b01e8cba82279476a8e94378030dc18e32b45fd875",
+        "chars": 523
+      },
+      {
+        "rel_path": "src/lib/features/dependent-features/dependent-features-service.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/7bb2829fc40791aa478e8ffca149c11b0f9cb05a/src/lib/features/dependent-features/dependent-features-service.ts",
+        "raw_sha256": "a53dd17fac6f8c7852c6c09b042362012ad10144b5f7f78a4393d70303cf0299",
+        "chars": 8992
+      },
+      {
+        "rel_path": "src/lib/features/events/event-service.ts",
+        "url": "https://raw.githubusercontent.com/Unleash/unleash/7bb2829fc40791aa478e8ffca149c11b0f9cb05a/src/lib/features/events/event-service.ts",
+        "raw_sha256": "3837728d6a86a843fd31859d1c2ba4e28acda3cd98f294c77b1eb4c4d84d47fe",
+        "chars": 9430
+      }
+    ]
+  },
+  {
+    "shard": 2,
+    "sample_id": "JSAC-0012_pre",
+    "pair_id": "JSAC-0012",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-84C9-QQPQ-2PQ5",
+    "repo": "The-40-Thieves/obsidian-tc",
+    "commit_sha": "f5a3048dd9f3c226b65408d4ab20019f71977236",
+    "l1_files": [
+      {
+        "rel_path": "packages/server/src/auth/jwt.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/f5a3048dd9f3c226b65408d4ab20019f71977236/packages/server/src/auth/jwt.ts",
+        "hygienized_sha256": "7e336bbccb568b32ab589bc80c9b19256430644e022e65e91e3b4b5d91e24cb5",
+        "chars": 1936
+      },
+      {
+        "rel_path": "packages/server/src/mcp/registry.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/f5a3048dd9f3c226b65408d4ab20019f71977236/packages/server/src/mcp/registry.ts",
+        "hygienized_sha256": "80ba971ad64459a738ce5d955e9292e6dc251ea927efb06998656a4930695c47",
+        "chars": 24951
+      },
+      {
+        "rel_path": "packages/server/src/transports/http.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/f5a3048dd9f3c226b65408d4ab20019f71977236/packages/server/src/transports/http.ts",
+        "hygienized_sha256": "1353813338311bfd35acabd003ae678fc1304fd2a0d1f7f2b2f3f67c02da9137",
+        "chars": 5770
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/server/src/acl.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/f5a3048dd9f3c226b65408d4ab20019f71977236/packages/server/src/acl.ts",
+        "raw_sha256": "f9bee1a4fefac901a052047915194b5e0f45633f4b05fb1b2013ea902bc4db51",
+        "chars": 2090
+      },
+      {
+        "rel_path": "packages/server/src/auth/verifier.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/f5a3048dd9f3c226b65408d4ab20019f71977236/packages/server/src/auth/verifier.ts",
+        "raw_sha256": "ebd79928c7f6cea6bf344249e9966def4150994e5bee503cbe1525486e5d86dd",
+        "chars": 1430
+      }
+    ]
+  },
+  {
+    "shard": 2,
+    "sample_id": "JSAC-0012_post",
+    "pair_id": "JSAC-0012",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-84C9-QQPQ-2PQ5",
+    "repo": "The-40-Thieves/obsidian-tc",
+    "commit_sha": "38b4992e87dc2715564236e1a42d005ab05a0194",
+    "l1_files": [
+      {
+        "rel_path": "packages/server/src/auth/jwt.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/38b4992e87dc2715564236e1a42d005ab05a0194/packages/server/src/auth/jwt.ts",
+        "hygienized_sha256": "2eea4d1484c7502f507b873fb8dd424cf2e7e9a91143500af83ac65c0be9140a",
+        "chars": 2213
+      },
+      {
+        "rel_path": "packages/server/src/mcp/registry.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/38b4992e87dc2715564236e1a42d005ab05a0194/packages/server/src/mcp/registry.ts",
+        "hygienized_sha256": "91c56dadb3b2762a3135d12866a9b18f1c99e6caaa26c1fe2cd4576a2acfc861",
+        "chars": 26135
+      },
+      {
+        "rel_path": "packages/server/src/transports/http.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/38b4992e87dc2715564236e1a42d005ab05a0194/packages/server/src/transports/http.ts",
+        "hygienized_sha256": "791f0e8441a5d90ad1363a54434a5a7991710527f2f435db6082f3560c1e423e",
+        "chars": 6131
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/server/src/acl.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/38b4992e87dc2715564236e1a42d005ab05a0194/packages/server/src/acl.ts",
+        "raw_sha256": "f9bee1a4fefac901a052047915194b5e0f45633f4b05fb1b2013ea902bc4db51",
+        "chars": 2090
+      },
+      {
+        "rel_path": "packages/server/src/auth/verifier.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/38b4992e87dc2715564236e1a42d005ab05a0194/packages/server/src/auth/verifier.ts",
+        "raw_sha256": "ebd79928c7f6cea6bf344249e9966def4150994e5bee503cbe1525486e5d86dd",
+        "chars": 1430
+      }
+    ]
+  },
+  {
+    "shard": 2,
+    "sample_id": "JSAC-0013_pre",
+    "pair_id": "JSAC-0013",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-43R2-C7G8-PRC8",
+    "repo": "The-40-Thieves/obsidian-tc",
+    "commit_sha": "6428bfe6fdfd43aa7b4b369be3aecd6a268fb928",
+    "l1_files": [
+      {
+        "rel_path": "packages/server/src/tools/m4/makemd-tools.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/6428bfe6fdfd43aa7b4b369be3aecd6a268fb928/packages/server/src/tools/m4/makemd-tools.ts",
+        "hygienized_sha256": "163083e0ef93466723104df881db70c4a64706a289c1d87ee98d81cfbccfed43",
+        "chars": 3584
+      },
+      {
+        "rel_path": "packages/server/src/tools/m4/tasks-tools.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/6428bfe6fdfd43aa7b4b369be3aecd6a268fb928/packages/server/src/tools/m4/tasks-tools.ts",
+        "hygienized_sha256": "4d7fcd81bf5f2dddc061d40c3d77836953531d8440274e4827c3d30d9e5bff39",
+        "chars": 10065
+      },
+      {
+        "rel_path": "packages/server/src/tools/m4/templater-tools.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/6428bfe6fdfd43aa7b4b369be3aecd6a268fb928/packages/server/src/tools/m4/templater-tools.ts",
+        "hygienized_sha256": "8b6a9029debcecc736e9d12c484bc50e2f6177621512a4611f7c95f38e1d7794",
+        "chars": 3144
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/server/src/vault/acl-read-filter.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/6428bfe6fdfd43aa7b4b369be3aecd6a268fb928/packages/server/src/vault/acl-read-filter.ts",
+        "raw_sha256": "e31095d32e4d47d0c699ea75e97bbacfd6643dbcd5cc93d75e1a9d5ddcad12ec",
+        "chars": 2859
+      },
+      {
+        "rel_path": "packages/server/src/acl.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/6428bfe6fdfd43aa7b4b369be3aecd6a268fb928/packages/server/src/acl.ts",
+        "raw_sha256": "e5609966b0c4ec31ed5b9d1d635852fdd7881726fc21afa2562566a731c40b6f",
+        "chars": 2957
+      },
+      {
+        "rel_path": "packages/server/src/vault/acl-path.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/6428bfe6fdfd43aa7b4b369be3aecd6a268fb928/packages/server/src/vault/acl-path.ts",
+        "raw_sha256": "5e2af881f5c91da3458f66bfb870aa4208216ac146ebc817d36c9c1f74346661",
+        "chars": 2925
+      }
+    ]
+  },
+  {
+    "shard": 2,
+    "sample_id": "JSAC-0013_post",
+    "pair_id": "JSAC-0013",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-43R2-C7G8-PRC8",
+    "repo": "The-40-Thieves/obsidian-tc",
+    "commit_sha": "5ab2109274acf0070601fa71a62b14ddc9652309",
+    "l1_files": [
+      {
+        "rel_path": "packages/server/src/tools/m4/makemd-tools.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/5ab2109274acf0070601fa71a62b14ddc9652309/packages/server/src/tools/m4/makemd-tools.ts",
+        "hygienized_sha256": "8b83caaeec8e63189508778dce92f20b439fe53e8944f872c04c38f976d71abe",
+        "chars": 3882
+      },
+      {
+        "rel_path": "packages/server/src/tools/m4/tasks-tools.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/5ab2109274acf0070601fa71a62b14ddc9652309/packages/server/src/tools/m4/tasks-tools.ts",
+        "hygienized_sha256": "bacc45ff4069034955e3eec51dc0611b708faf92cf1b57d77e604103bf1f0d27",
+        "chars": 10405
+      },
+      {
+        "rel_path": "packages/server/src/tools/m4/templater-tools.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/5ab2109274acf0070601fa71a62b14ddc9652309/packages/server/src/tools/m4/templater-tools.ts",
+        "hygienized_sha256": "58aba09a1d9f0a16c84d5d3e8a970a9ff0853180b292a8d666c31681f2034b6f",
+        "chars": 3707
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/server/src/vault/acl-read-filter.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/5ab2109274acf0070601fa71a62b14ddc9652309/packages/server/src/vault/acl-read-filter.ts",
+        "raw_sha256": "e31095d32e4d47d0c699ea75e97bbacfd6643dbcd5cc93d75e1a9d5ddcad12ec",
+        "chars": 2859
+      },
+      {
+        "rel_path": "packages/server/src/acl.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/5ab2109274acf0070601fa71a62b14ddc9652309/packages/server/src/acl.ts",
+        "raw_sha256": "e5609966b0c4ec31ed5b9d1d635852fdd7881726fc21afa2562566a731c40b6f",
+        "chars": 2957
+      },
+      {
+        "rel_path": "packages/server/src/vault/acl-path.ts",
+        "url": "https://raw.githubusercontent.com/The-40-Thieves/obsidian-tc/5ab2109274acf0070601fa71a62b14ddc9652309/packages/server/src/vault/acl-path.ts",
+        "raw_sha256": "5e2af881f5c91da3458f66bfb870aa4208216ac146ebc817d36c9c1f74346661",
+        "chars": 2925
+      }
+    ]
+  },
+  {
+    "shard": 2,
+    "sample_id": "JSAC-0014_pre",
+    "pair_id": "JSAC-0014",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-XM43-3M56-W3WF",
+    "repo": "TryGhost/Ghost",
+    "commit_sha": "ee7b991b466a7849c70f9d1caed8e491ee4113c6",
+    "l1_files": [
+      {
+        "rel_path": "ghost/core/core/server/services/members/members-api/controllers/router-controller.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/ee7b991b466a7849c70f9d1caed8e491ee4113c6/ghost/core/core/server/services/members/members-api/controllers/router-controller.js",
+        "hygienized_sha256": "b9251a0127d0c18ac5c34e94445a26da6401d473fcb0e1c75e05c026d2ba4999",
+        "chars": 44483
+      },
+      {
+        "rel_path": "ghost/core/core/server/services/stripe/services/webhook/checkout-session-event-service.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/ee7b991b466a7849c70f9d1caed8e491ee4113c6/ghost/core/core/server/services/stripe/services/webhook/checkout-session-event-service.js",
+        "hygienized_sha256": "05b7c5086e3164088cbba7a974430f4792993e35368ed9b0d097620fe9b8c035",
+        "chars": 12439
+      },
+      {
+        "rel_path": "ghost/core/core/server/services/stripe/stripe-api.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/ee7b991b466a7849c70f9d1caed8e491ee4113c6/ghost/core/core/server/services/stripe/stripe-api.js",
+        "hygienized_sha256": "bd1539bebf363b8ec46518dbae9319fbd54a139f6b840cffd801c3f3e3ee67c2",
+        "chars": 36935
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "ghost/core/core/server/services/lib/member-signup-contexts.ts",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/ee7b991b466a7849c70f9d1caed8e491ee4113c6/ghost/core/core/server/services/lib/member-signup-contexts.ts",
+        "raw_sha256": "4bb8cc29b959867bf85ed3ccf162614b42c0c52c2aff9a35615febcf551d2536",
+        "chars": 1240
+      },
+      {
+        "rel_path": "ghost/core/core/server/services/members/members-api/utils/has-active-offer.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/ee7b991b466a7849c70f9d1caed8e491ee4113c6/ghost/core/core/server/services/members/members-api/utils/has-active-offer.js",
+        "raw_sha256": "41cf18cf42424719029ccb092c0468a1c1d618e22294516f4728241de7b60aa2",
+        "chars": 1845
+      },
+      {
+        "rel_path": "ghost/core/core/server/services/members/members-api/utils/normalize-email.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/ee7b991b466a7849c70f9d1caed8e491ee4113c6/ghost/core/core/server/services/members/members-api/utils/normalize-email.js",
+        "raw_sha256": "86573f1f9428fe84f71285cc4ba86159f44ee6cf5d802441b1c29e14bcfa73f9",
+        "chars": 716
+      }
+    ]
+  },
+  {
+    "shard": 2,
+    "sample_id": "JSAC-0014_post",
+    "pair_id": "JSAC-0014",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-XM43-3M56-W3WF",
+    "repo": "TryGhost/Ghost",
+    "commit_sha": "cab716cd015ac04b7ee50c7a405478d97bc7b1e0",
+    "l1_files": [
+      {
+        "rel_path": "ghost/core/core/server/services/members/members-api/controllers/router-controller.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/cab716cd015ac04b7ee50c7a405478d97bc7b1e0/ghost/core/core/server/services/members/members-api/controllers/router-controller.js",
+        "hygienized_sha256": "d473b4facaae4e99e95e6652b801e2a7117a01b021e8aadbbbca37ae3e1d015a",
+        "chars": 44942
+      },
+      {
+        "rel_path": "ghost/core/core/server/services/stripe/services/webhook/checkout-session-event-service.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/cab716cd015ac04b7ee50c7a405478d97bc7b1e0/ghost/core/core/server/services/stripe/services/webhook/checkout-session-event-service.js",
+        "hygienized_sha256": "c42c7da08a797bfd2b6e2e418257bcedd4c94528946deaaf089f9617de561681",
+        "chars": 13081
+      },
+      {
+        "rel_path": "ghost/core/core/server/services/stripe/stripe-api.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/cab716cd015ac04b7ee50c7a405478d97bc7b1e0/ghost/core/core/server/services/stripe/stripe-api.js",
+        "hygienized_sha256": "1803f839a0b53ff8d70b7315aa0a3d6a5a53470967c9a8d03a61274d52c37156",
+        "chars": 36726
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "ghost/core/core/server/services/lib/member-signup-contexts.ts",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/cab716cd015ac04b7ee50c7a405478d97bc7b1e0/ghost/core/core/server/services/lib/member-signup-contexts.ts",
+        "raw_sha256": "4bb8cc29b959867bf85ed3ccf162614b42c0c52c2aff9a35615febcf551d2536",
+        "chars": 1240
+      },
+      {
+        "rel_path": "ghost/core/core/server/services/members/members-api/utils/has-active-offer.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/cab716cd015ac04b7ee50c7a405478d97bc7b1e0/ghost/core/core/server/services/members/members-api/utils/has-active-offer.js",
+        "raw_sha256": "41cf18cf42424719029ccb092c0468a1c1d618e22294516f4728241de7b60aa2",
+        "chars": 1845
+      },
+      {
+        "rel_path": "ghost/core/core/server/services/members/members-api/utils/normalize-email.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/cab716cd015ac04b7ee50c7a405478d97bc7b1e0/ghost/core/core/server/services/members/members-api/utils/normalize-email.js",
+        "raw_sha256": "86573f1f9428fe84f71285cc4ba86159f44ee6cf5d802441b1c29e14bcfa73f9",
+        "chars": 716
+      }
+    ]
+  },
+  {
+    "shard": 2,
+    "sample_id": "JSAC-0015_pre",
+    "pair_id": "JSAC-0015",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-4PVX-FWJJ-8GPC",
+    "repo": "TryGhost/Ghost",
+    "commit_sha": "d23d552e257e2696c60293bc5cd7898a49d6bd1f",
+    "l1_files": [
+      {
+        "rel_path": "ghost/core/core/server/models/user.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/d23d552e257e2696c60293bc5cd7898a49d6bd1f/ghost/core/core/server/models/user.js",
+        "hygienized_sha256": "ede59156c860cff8debef425bc42d633afd8bb8c6935499459b2e1e2d21683b5",
+        "chars": 44052
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "ghost/core/core/server/models/role-utils.ts",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/d23d552e257e2696c60293bc5cd7898a49d6bd1f/ghost/core/core/server/models/role-utils.ts",
+        "raw_sha256": "f9125101361305bfb31a8afba75830ad9644ae2556e8f3ac544363ff3b3e60ee",
+        "chars": 1915
+      },
+      {
+        "rel_path": "ghost/core/core/server/services/limits.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/d23d552e257e2696c60293bc5cd7898a49d6bd1f/ghost/core/core/server/services/limits.js",
+        "raw_sha256": "6a7392d87a461a4493b779301927e1f07d78319f41e8e4a9487fe7f1c1ea6bbf",
+        "chars": 1800
+      },
+      {
+        "rel_path": "ghost/core/core/server/services/permissions/index.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/d23d552e257e2696c60293bc5cd7898a49d6bd1f/ghost/core/core/server/services/permissions/index.js",
+        "raw_sha256": "0ca6b935a2349fd97bb2116f5bf1d54f37fa232e2d92481f91e2bb99741a357a",
+        "chars": 605
+      }
+    ]
+  },
+  {
+    "shard": 2,
+    "sample_id": "JSAC-0015_post",
+    "pair_id": "JSAC-0015",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-4PVX-FWJJ-8GPC",
+    "repo": "TryGhost/Ghost",
+    "commit_sha": "99c5642b9bb481df4811a004a6f19d6143ed9aaf",
+    "l1_files": [
+      {
+        "rel_path": "ghost/core/core/server/models/user.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/99c5642b9bb481df4811a004a6f19d6143ed9aaf/ghost/core/core/server/models/user.js",
+        "hygienized_sha256": "387d69a5c29598eb4d031b59b430a827623eabfdfbc18d9b7195127d17ef714a",
+        "chars": 44339
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "ghost/core/core/server/models/role-utils.ts",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/99c5642b9bb481df4811a004a6f19d6143ed9aaf/ghost/core/core/server/models/role-utils.ts",
+        "raw_sha256": "f9125101361305bfb31a8afba75830ad9644ae2556e8f3ac544363ff3b3e60ee",
+        "chars": 1915
+      },
+      {
+        "rel_path": "ghost/core/core/server/services/limits.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/99c5642b9bb481df4811a004a6f19d6143ed9aaf/ghost/core/core/server/services/limits.js",
+        "raw_sha256": "6a7392d87a461a4493b779301927e1f07d78319f41e8e4a9487fe7f1c1ea6bbf",
+        "chars": 1800
+      },
+      {
+        "rel_path": "ghost/core/core/server/services/permissions/index.js",
+        "url": "https://raw.githubusercontent.com/TryGhost/Ghost/99c5642b9bb481df4811a004a6f19d6143ed9aaf/ghost/core/core/server/services/permissions/index.js",
+        "raw_sha256": "0ca6b935a2349fd97bb2116f5bf1d54f37fa232e2d92481f91e2bb99741a357a",
+        "chars": 605
+      }
+    ]
+  },
+  {
+    "shard": 3,
+    "sample_id": "JSAC-0016_pre",
+    "pair_id": "JSAC-0016",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-6CF5-GC4Q-FM3X",
+    "repo": "sveltejs/kit",
+    "commit_sha": "d955d1b604a051c0b21f59c6f9709b36756090b5",
+    "l1_files": [
+      {
+        "rel_path": "packages/kit/src/runtime/app/server/remote/query.js",
+        "url": "https://raw.githubusercontent.com/sveltejs/kit/d955d1b604a051c0b21f59c6f9709b36756090b5/packages/kit/src/runtime/app/server/remote/query.js",
+        "hygienized_sha256": "1fff80aff78736642c0baa2c9616b3c65fdaa3f86c0c2c5fb319afab4ddb1231",
+        "chars": 19376
+      },
+      {
+        "rel_path": "packages/kit/src/types/internal.d.ts",
+        "url": "https://raw.githubusercontent.com/sveltejs/kit/d955d1b604a051c0b21f59c6f9709b36756090b5/packages/kit/src/types/internal.d.ts",
+        "hygienized_sha256": "06a8b8ec0c4adc74fca994daa6c9af38088bcc821187e6d7e792a9c86fffd196",
+        "chars": 24855
+      }
+    ],
+    "l2_files": []
+  },
+  {
+    "shard": 3,
+    "sample_id": "JSAC-0016_post",
+    "pair_id": "JSAC-0016",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-6CF5-GC4Q-FM3X",
+    "repo": "sveltejs/kit",
+    "commit_sha": "352981356b22f775b0fbe6475fd19c7680ab5c9a",
+    "l1_files": [
+      {
+        "rel_path": "packages/kit/src/runtime/app/server/remote/query.js",
+        "url": "https://raw.githubusercontent.com/sveltejs/kit/352981356b22f775b0fbe6475fd19c7680ab5c9a/packages/kit/src/runtime/app/server/remote/query.js",
+        "hygienized_sha256": "dcbd0433fa5d8741752991eeac2e6ed33fb21642f9f99c2519e74aa748a2e47d",
+        "chars": 19367
+      },
+      {
+        "rel_path": "packages/kit/src/types/internal.d.ts",
+        "url": "https://raw.githubusercontent.com/sveltejs/kit/352981356b22f775b0fbe6475fd19c7680ab5c9a/packages/kit/src/types/internal.d.ts",
+        "hygienized_sha256": "4ed644c7137c092f71d6ff60202138fa759b7c813d2d3da255abb48f68b13030",
+        "chars": 24881
+      }
+    ],
+    "l2_files": []
+  },
+  {
+    "shard": 3,
+    "sample_id": "JSAC-0017_pre",
+    "pair_id": "JSAC-0017",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-XGGF-M53X-JC3F",
+    "repo": "node-opcua/node-opcua",
+    "commit_sha": "c2e0dfe852d0a75eb69494ce59df942dc82514d4",
+    "l1_files": [
+      {
+        "rel_path": "packages/node-opcua-address-space/source/session_context.ts",
+        "url": "https://raw.githubusercontent.com/node-opcua/node-opcua/c2e0dfe852d0a75eb69494ce59df942dc82514d4/packages/node-opcua-address-space/source/session_context.ts",
+        "hygienized_sha256": "105fe8593beda7e0ec0a7f461f55f3e2c6be2c741b3d638cd276090389bd2c18",
+        "chars": 29318
+      },
+      {
+        "rel_path": "packages/node-opcua-server/source/server_engine.ts",
+        "url": "https://raw.githubusercontent.com/node-opcua/node-opcua/c2e0dfe852d0a75eb69494ce59df942dc82514d4/packages/node-opcua-server/source/server_engine.ts",
+        "hygienized_sha256": "667a141d024d556228ec10e0a92aab0e8106afd59e8efb188ffa991552020b31",
+        "chars": 100379
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/node-opcua-server/source/addressSpace_accessor.ts",
+        "url": "https://raw.githubusercontent.com/node-opcua/node-opcua/c2e0dfe852d0a75eb69494ce59df942dc82514d4/packages/node-opcua-server/source/addressSpace_accessor.ts",
+        "raw_sha256": "e1fe03aff2544ddcf27aa4ed28bc865a9743613b383c80a3a8c796ca5be2a97b",
+        "chars": 18559
+      },
+      {
+        "rel_path": "packages/node-opcua-server/source/i_address_space_accessor.ts",
+        "url": "https://raw.githubusercontent.com/node-opcua/node-opcua/c2e0dfe852d0a75eb69494ce59df942dc82514d4/packages/node-opcua-server/source/i_address_space_accessor.ts",
+        "raw_sha256": "9fa9e200ce940627735969089561be0ae20ccb5ebce6799486568a507a7a0280",
+        "chars": 961
+      },
+      {
+        "rel_path": "packages/node-opcua-server/source/server_session.ts",
+        "url": "https://raw.githubusercontent.com/node-opcua/node-opcua/c2e0dfe852d0a75eb69494ce59df942dc82514d4/packages/node-opcua-server/source/server_session.ts",
+        "raw_sha256": "4ae8753896547db538fc2a47ecc27e9afc5686bfdf28c61da0dd9647488c72ce",
+        "chars": 44590
+      }
+    ]
+  },
+  {
+    "shard": 3,
+    "sample_id": "JSAC-0017_post",
+    "pair_id": "JSAC-0017",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-XGGF-M53X-JC3F",
+    "repo": "node-opcua/node-opcua",
+    "commit_sha": "0261e873900800983c622e01120f484dc6063698",
+    "l1_files": [
+      {
+        "rel_path": "packages/node-opcua-address-space/source/session_context.ts",
+        "url": "https://raw.githubusercontent.com/node-opcua/node-opcua/0261e873900800983c622e01120f484dc6063698/packages/node-opcua-address-space/source/session_context.ts",
+        "hygienized_sha256": "043f6735dd9e89f134dd8c66c5d506706e5c7bf3239bf99b9053b6ca1f0bedca",
+        "chars": 30398
+      },
+      {
+        "rel_path": "packages/node-opcua-server/source/server_engine.ts",
+        "url": "https://raw.githubusercontent.com/node-opcua/node-opcua/0261e873900800983c622e01120f484dc6063698/packages/node-opcua-server/source/server_engine.ts",
+        "hygienized_sha256": "14ca809fb594514ae159a3d3855b2922e0492b1bed3475da2a7d103a241362ba",
+        "chars": 100950
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/node-opcua-server/source/addressSpace_accessor.ts",
+        "url": "https://raw.githubusercontent.com/node-opcua/node-opcua/0261e873900800983c622e01120f484dc6063698/packages/node-opcua-server/source/addressSpace_accessor.ts",
+        "raw_sha256": "e1fe03aff2544ddcf27aa4ed28bc865a9743613b383c80a3a8c796ca5be2a97b",
+        "chars": 18559
+      },
+      {
+        "rel_path": "packages/node-opcua-server/source/i_address_space_accessor.ts",
+        "url": "https://raw.githubusercontent.com/node-opcua/node-opcua/0261e873900800983c622e01120f484dc6063698/packages/node-opcua-server/source/i_address_space_accessor.ts",
+        "raw_sha256": "9fa9e200ce940627735969089561be0ae20ccb5ebce6799486568a507a7a0280",
+        "chars": 961
+      },
+      {
+        "rel_path": "packages/node-opcua-server/source/server_session.ts",
+        "url": "https://raw.githubusercontent.com/node-opcua/node-opcua/0261e873900800983c622e01120f484dc6063698/packages/node-opcua-server/source/server_session.ts",
+        "raw_sha256": "4ae8753896547db538fc2a47ecc27e9afc5686bfdf28c61da0dd9647488c72ce",
+        "chars": 44590
+      }
+    ]
+  },
+  {
+    "shard": 3,
+    "sample_id": "JSAC-0018_pre",
+    "pair_id": "JSAC-0018",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-R4WM-X892-VJMX",
+    "repo": "nestjs/nest",
+    "commit_sha": "dd90f57f40737916cb5606faef10ef8ebae5c319",
+    "l1_files": [
+      {
+        "rel_path": "packages/platform-fastify/adapters/fastify-adapter.ts",
+        "url": "https://raw.githubusercontent.com/nestjs/nest/dd90f57f40737916cb5606faef10ef8ebae5c319/packages/platform-fastify/adapters/fastify-adapter.ts",
+        "hygienized_sha256": "32cbe5dfa8ef6fcb74f1e84820775ebce7ec81935778f4229bed4813b7eae5c9",
+        "chars": 25385
+      },
+      {
+        "rel_path": "packages/platform-fastify/adapters/middie/fastify-middie.ts",
+        "url": "https://raw.githubusercontent.com/nestjs/nest/dd90f57f40737916cb5606faef10ef8ebae5c319/packages/platform-fastify/adapters/middie/fastify-middie.ts",
+        "hygienized_sha256": "2e5838a34b00888bdfa8a02e3d553bc8b5f1a43b8e7d0f886c07f92758a349e9",
+        "chars": 9159
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/platform-fastify/constants.ts",
+        "url": "https://raw.githubusercontent.com/nestjs/nest/dd90f57f40737916cb5606faef10ef8ebae5c319/packages/platform-fastify/constants.ts",
+        "raw_sha256": "776e285b43f792416a2d8380daf6123babd74502e7b825c4ffef3ca0639948df",
+        "chars": 231
+      }
+    ]
+  },
+  {
+    "shard": 3,
+    "sample_id": "JSAC-0018_post",
+    "pair_id": "JSAC-0018",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-R4WM-X892-VJMX",
+    "repo": "nestjs/nest",
+    "commit_sha": "d74e9a8c5f3f1785445fd0dd37ea4818127b1f1c",
+    "l1_files": [
+      {
+        "rel_path": "packages/platform-fastify/adapters/fastify-adapter.ts",
+        "url": "https://raw.githubusercontent.com/nestjs/nest/d74e9a8c5f3f1785445fd0dd37ea4818127b1f1c/packages/platform-fastify/adapters/fastify-adapter.ts",
+        "hygienized_sha256": "b6e3140a66e240ab4013ada0a534981b6d642b54018eb44e4c6e471f426f6bc0",
+        "chars": 26583
+      },
+      {
+        "rel_path": "packages/platform-fastify/adapters/middie/fastify-middie.ts",
+        "url": "https://raw.githubusercontent.com/nestjs/nest/d74e9a8c5f3f1785445fd0dd37ea4818127b1f1c/packages/platform-fastify/adapters/middie/fastify-middie.ts",
+        "hygienized_sha256": "2615c06a35c4f33aa1a5fcd29437df8b1f57f91f26caab78c7171d0efdfeb8c3",
+        "chars": 11153
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/platform-fastify/constants.ts",
+        "url": "https://raw.githubusercontent.com/nestjs/nest/d74e9a8c5f3f1785445fd0dd37ea4818127b1f1c/packages/platform-fastify/constants.ts",
+        "raw_sha256": "776e285b43f792416a2d8380daf6123babd74502e7b825c4ffef3ca0639948df",
+        "chars": 231
+      }
+    ]
+  },
+  {
+    "shard": 3,
+    "sample_id": "JSAC-0019_pre",
+    "pair_id": "JSAC-0019",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-M4H2-MJFM-MP55",
+    "repo": "mercurius-js/mercurius",
+    "commit_sha": "249809aed8c6bcb98c1d53404c6896b32e1f29e1",
+    "l1_files": [
+      {
+        "rel_path": "index.js",
+        "url": "https://raw.githubusercontent.com/mercurius-js/mercurius/249809aed8c6bcb98c1d53404c6896b32e1f29e1/index.js",
+        "hygienized_sha256": "62ec688291e656bd18798750e34f645bdf91e746011961bc920c165014735683",
+        "chars": 20135
+      },
+      {
+        "rel_path": "lib/routes.js",
+        "url": "https://raw.githubusercontent.com/mercurius-js/mercurius/249809aed8c6bcb98c1d53404c6896b32e1f29e1/lib/routes.js",
+        "hygienized_sha256": "fdcde037ab5cc4e57689257941ca27d8acfaf08e04dc1fc2cd29d8e5c000c1eb",
+        "chars": 12329
+      },
+      {
+        "rel_path": "lib/subscription-connection.js",
+        "url": "https://raw.githubusercontent.com/mercurius-js/mercurius/249809aed8c6bcb98c1d53404c6896b32e1f29e1/lib/subscription-connection.js",
+        "hygienized_sha256": "e79fcd2d3f5f1ae1c465f5008728f694b65c546f27b29822af7520941a7b0fb1",
+        "chars": 14218
+      },
+      {
+        "rel_path": "lib/subscription.js",
+        "url": "https://raw.githubusercontent.com/mercurius-js/mercurius/249809aed8c6bcb98c1d53404c6896b32e1f29e1/lib/subscription.js",
+        "hygienized_sha256": "649577c256deebad9e4b57b7fed13ebf00c8e678f3b7efeebc46f0682108d209",
+        "chars": 2798
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "lib/csrf.js",
+        "url": "https://raw.githubusercontent.com/mercurius-js/mercurius/249809aed8c6bcb98c1d53404c6896b32e1f29e1/lib/csrf.js",
+        "raw_sha256": "b31a521faa817971d464dff353db344f04c43992e084b208e246b888a8169587",
+        "chars": 3847
+      }
+    ]
+  },
+  {
+    "shard": 3,
+    "sample_id": "JSAC-0019_post",
+    "pair_id": "JSAC-0019",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-M4H2-MJFM-MP55",
+    "repo": "mercurius-js/mercurius",
+    "commit_sha": "5b56f60f4b0d60780b0ff499a479bd830bdd6986",
+    "l1_files": [
+      {
+        "rel_path": "index.js",
+        "url": "https://raw.githubusercontent.com/mercurius-js/mercurius/5b56f60f4b0d60780b0ff499a479bd830bdd6986/index.js",
+        "hygienized_sha256": "bf3e5ac614f42a1bd2190de6fd66619528571198bd04e2b36b845fe03a2c948b",
+        "chars": 20158
+      },
+      {
+        "rel_path": "lib/routes.js",
+        "url": "https://raw.githubusercontent.com/mercurius-js/mercurius/5b56f60f4b0d60780b0ff499a479bd830bdd6986/lib/routes.js",
+        "hygienized_sha256": "427d966432f79cda4a7fb8c8ca222b3b47fd46050eeeca806b0e71d9e31daabc",
+        "chars": 12373
+      },
+      {
+        "rel_path": "lib/subscription-connection.js",
+        "url": "https://raw.githubusercontent.com/mercurius-js/mercurius/5b56f60f4b0d60780b0ff499a479bd830bdd6986/lib/subscription-connection.js",
+        "hygienized_sha256": "48ef9d4b442ccb64b49aa8ae22502bff00e18ea47b3e03a0885cd4d57aec60a4",
+        "chars": 14629
+      },
+      {
+        "rel_path": "lib/subscription.js",
+        "url": "https://raw.githubusercontent.com/mercurius-js/mercurius/5b56f60f4b0d60780b0ff499a479bd830bdd6986/lib/subscription.js",
+        "hygienized_sha256": "c0b11b866bfe76cf651400e0a366b6c04373fd4a4fdccb498f48d64a4cea40ec",
+        "chars": 2878
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "lib/csrf.js",
+        "url": "https://raw.githubusercontent.com/mercurius-js/mercurius/5b56f60f4b0d60780b0ff499a479bd830bdd6986/lib/csrf.js",
+        "raw_sha256": "b31a521faa817971d464dff353db344f04c43992e084b208e246b888a8169587",
+        "chars": 3847
+      }
+    ]
+  },
+  {
+    "shard": 3,
+    "sample_id": "JSAC-0020_pre",
+    "pair_id": "JSAC-0020",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-5324-3W58-QPP2",
+    "repo": "mem0ai/mem0",
+    "commit_sha": "35a125585e5e9ec31ee60094a08ae92337cff75a",
+    "l1_files": [
+      {
+        "rel_path": "mem0-ts/src/oss/src/memory/index.ts",
+        "url": "https://raw.githubusercontent.com/mem0ai/mem0/35a125585e5e9ec31ee60094a08ae92337cff75a/mem0-ts/src/oss/src/memory/index.ts",
+        "hygienized_sha256": "ed50487e481e2cf47437c9215c384bf3600554d6dd651ead5e98d3eaf950842e",
+        "chars": 69973
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "mem0-ts/src/client/config.ts",
+        "url": "https://raw.githubusercontent.com/mem0ai/mem0/35a125585e5e9ec31ee60094a08ae92337cff75a/mem0-ts/src/client/config.ts",
+        "raw_sha256": "872b94589d5dd1d3f893b94d860bd0881ea54ce70ead79c3c7500d5cea0e9851",
+        "chars": 4748
+      }
+    ]
+  },
+  {
+    "shard": 3,
+    "sample_id": "JSAC-0020_post",
+    "pair_id": "JSAC-0020",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-5324-3W58-QPP2",
+    "repo": "mem0ai/mem0",
+    "commit_sha": "71f2ebefa3494da21550fb525216818776cde67f",
+    "l1_files": [
+      {
+        "rel_path": "mem0-ts/src/oss/src/memory/index.ts",
+        "url": "https://raw.githubusercontent.com/mem0ai/mem0/71f2ebefa3494da21550fb525216818776cde67f/mem0-ts/src/oss/src/memory/index.ts",
+        "hygienized_sha256": "8db2991c89e7fbf2a1f8ca311d3dfad3c14abe36400967a3341debc859a43a73",
+        "chars": 70160
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "mem0-ts/src/client/config.ts",
+        "url": "https://raw.githubusercontent.com/mem0ai/mem0/71f2ebefa3494da21550fb525216818776cde67f/mem0-ts/src/client/config.ts",
+        "raw_sha256": "872b94589d5dd1d3f893b94d860bd0881ea54ce70ead79c3c7500d5cea0e9851",
+        "chars": 4748
+      }
+    ]
+  },
+  {
+    "shard": 4,
+    "sample_id": "JSAC-0021_pre",
+    "pair_id": "JSAC-0021",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-4QPV-39HG-F7FX",
+    "repo": "jhb-software/payload-plugins",
+    "commit_sha": "1ac5d7ee8bf228a214723439b959d8f2740dd4ec",
+    "l1_files": [
+      {
+        "rel_path": "alt-text/src/endpoints/bulkGenerateAltTexts.ts",
+        "url": "https://raw.githubusercontent.com/jhb-software/payload-plugins/1ac5d7ee8bf228a214723439b959d8f2740dd4ec/alt-text/src/endpoints/bulkGenerateAltTexts.ts",
+        "hygienized_sha256": "13dd1b9a4c0b08dae79c1645f40a497b1059a153a08bb983ae19b5de87a4b3d4",
+        "chars": 5210
+      },
+      {
+        "rel_path": "alt-text/src/endpoints/generateAltText.ts",
+        "url": "https://raw.githubusercontent.com/jhb-software/payload-plugins/1ac5d7ee8bf228a214723439b959d8f2740dd4ec/alt-text/src/endpoints/generateAltText.ts",
+        "hygienized_sha256": "5da983c7b73a9f2ce8d582244a87623d11f16a00fde3e3020610c1aa31a8bd9e",
+        "chars": 4606
+      },
+      {
+        "rel_path": "alt-text/src/utilities/altTextHealth.ts",
+        "url": "https://raw.githubusercontent.com/jhb-software/payload-plugins/1ac5d7ee8bf228a214723439b959d8f2740dd4ec/alt-text/src/utilities/altTextHealth.ts",
+        "hygienized_sha256": "089a30511bbe7df9864d76c4ca1c9b5005255e0fac443d3eec1750eb3d449146",
+        "chars": 6530
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "alt-text/src/endpoints/schemas.ts",
+        "url": "https://raw.githubusercontent.com/jhb-software/payload-plugins/1ac5d7ee8bf228a214723439b959d8f2740dd4ec/alt-text/src/endpoints/schemas.ts",
+        "raw_sha256": "dd8b103cf40f4d7df19b5ae7f6f30e860a34a8af08e5b024860bddb1c55648ab",
+        "chars": 595
+      }
+    ]
+  },
+  {
+    "shard": 4,
+    "sample_id": "JSAC-0021_post",
+    "pair_id": "JSAC-0021",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-4QPV-39HG-F7FX",
+    "repo": "jhb-software/payload-plugins",
+    "commit_sha": "e39634868ce13a414e2981e219befc58101654d3",
+    "l1_files": [
+      {
+        "rel_path": "alt-text/src/endpoints/bulkGenerateAltTexts.ts",
+        "url": "https://raw.githubusercontent.com/jhb-software/payload-plugins/e39634868ce13a414e2981e219befc58101654d3/alt-text/src/endpoints/bulkGenerateAltTexts.ts",
+        "hygienized_sha256": "19ea8f2e4f25eae4c0ec5f2c371dedee8ed6397cb7bfb0d9c2119558b921fa57",
+        "chars": 5608
+      },
+      {
+        "rel_path": "alt-text/src/endpoints/generateAltText.ts",
+        "url": "https://raw.githubusercontent.com/jhb-software/payload-plugins/e39634868ce13a414e2981e219befc58101654d3/alt-text/src/endpoints/generateAltText.ts",
+        "hygienized_sha256": "ab396e4119c7eb9c9a63ed44e8cc54877987a7eca69b6a76fcb6895a3164fe13",
+        "chars": 5028
+      },
+      {
+        "rel_path": "alt-text/src/utilities/altTextHealth.ts",
+        "url": "https://raw.githubusercontent.com/jhb-software/payload-plugins/e39634868ce13a414e2981e219befc58101654d3/alt-text/src/utilities/altTextHealth.ts",
+        "hygienized_sha256": "226f855ecb65ea87a855399a9dee08ab61ffe9aaeee7e23bff1ee0ebc76ac291",
+        "chars": 8293
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "alt-text/src/endpoints/schemas.ts",
+        "url": "https://raw.githubusercontent.com/jhb-software/payload-plugins/e39634868ce13a414e2981e219befc58101654d3/alt-text/src/endpoints/schemas.ts",
+        "raw_sha256": "dd8b103cf40f4d7df19b5ae7f6f30e860a34a8af08e5b024860bddb1c55648ab",
+        "chars": 595
+      }
+    ]
+  },
+  {
+    "shard": 4,
+    "sample_id": "JSAC-0022_pre",
+    "pair_id": "JSAC-0022",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-XQ8M-7C5P-C2R6",
+    "repo": "auth0/nextjs-auth0",
+    "commit_sha": "b06d30f26a22cd738ddfd5cfdaff8a4faf4328b6",
+    "l1_files": [
+      {
+        "rel_path": "src/server/auth-client-provider.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/b06d30f26a22cd738ddfd5cfdaff8a4faf4328b6/src/server/auth-client-provider.ts",
+        "hygienized_sha256": "80c47a69231b4247adf7edd13cc2559af799f2d8a1daf2f9a6ef9377959c65cc",
+        "chars": 8249
+      },
+      {
+        "rel_path": "src/server/auth-client.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/b06d30f26a22cd738ddfd5cfdaff8a4faf4328b6/src/server/auth-client.ts",
+        "hygienized_sha256": "57ecea957e6f91d7c2206f629a22b84d78736328cd42b65cdee0ea46c4c4d8e4",
+        "chars": 133276
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/server/session/abstract-session-store.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/b06d30f26a22cd738ddfd5cfdaff8a4faf4328b6/src/server/session/abstract-session-store.ts",
+        "raw_sha256": "6f99d1bb9f6a369b94c2cb009f246b82bbf8219535a9d83eb036c1584fa6306e",
+        "chars": 4919
+      },
+      {
+        "rel_path": "src/server/user.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/b06d30f26a22cd738ddfd5cfdaff8a4faf4328b6/src/server/user.ts",
+        "raw_sha256": "7c9217898560f5e48d51bd5c09eaa8f758e1bff5b3617ebf12101fec1ae50568",
+        "chars": 701
+      },
+      {
+        "rel_path": "src/utils/authorization-params-helpers.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/b06d30f26a22cd738ddfd5cfdaff8a4faf4328b6/src/utils/authorization-params-helpers.ts",
+        "raw_sha256": "5ba19bb7ed18100c852f5b948458d577e5b8fcc122e440662102305d055086bc",
+        "chars": 2538
+      }
+    ]
+  },
+  {
+    "shard": 4,
+    "sample_id": "JSAC-0022_post",
+    "pair_id": "JSAC-0022",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-XQ8M-7C5P-C2R6",
+    "repo": "auth0/nextjs-auth0",
+    "commit_sha": "98c36dc306970c2230ea1a32efef431d29b99978",
+    "l1_files": [
+      {
+        "rel_path": "src/server/auth-client-provider.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/98c36dc306970c2230ea1a32efef431d29b99978/src/server/auth-client-provider.ts",
+        "hygienized_sha256": "9084c2ba7098330c08ee71a453acac03483ba3b95fda7e97d15e6502c189ba54",
+        "chars": 7046
+      },
+      {
+        "rel_path": "src/server/auth-client.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/98c36dc306970c2230ea1a32efef431d29b99978/src/server/auth-client.ts",
+        "hygienized_sha256": "74757b1e7fa9c712d64b3b2cc48dfcf183c9f89ab85a9258384a45f2bc6a35a3",
+        "chars": 132834
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/server/session/abstract-session-store.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/98c36dc306970c2230ea1a32efef431d29b99978/src/server/session/abstract-session-store.ts",
+        "raw_sha256": "6f99d1bb9f6a369b94c2cb009f246b82bbf8219535a9d83eb036c1584fa6306e",
+        "chars": 4919
+      },
+      {
+        "rel_path": "src/server/user.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/98c36dc306970c2230ea1a32efef431d29b99978/src/server/user.ts",
+        "raw_sha256": "7c9217898560f5e48d51bd5c09eaa8f758e1bff5b3617ebf12101fec1ae50568",
+        "chars": 701
+      },
+      {
+        "rel_path": "src/utils/authorization-params-helpers.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/98c36dc306970c2230ea1a32efef431d29b99978/src/utils/authorization-params-helpers.ts",
+        "raw_sha256": "5ba19bb7ed18100c852f5b948458d577e5b8fcc122e440662102305d055086bc",
+        "chars": 2538
+      }
+    ]
+  },
+  {
+    "shard": 4,
+    "sample_id": "JSAC-0023_pre",
+    "pair_id": "JSAC-0023",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-WCGJ-F865-C7J7",
+    "repo": "auth0/nextjs-auth0",
+    "commit_sha": "234ec674ef724cf6ab7561cdce4fa9543c06256b",
+    "l1_files": [
+      {
+        "rel_path": "src/server/client.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/234ec674ef724cf6ab7561cdce4fa9543c06256b/src/server/client.ts",
+        "hygienized_sha256": "2f0b95763d5473983d69e348a2c21f81676b18b030853ecdb576a537e717069e",
+        "chars": 45166
+      },
+      {
+        "rel_path": "src/server/token-request-cache.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/234ec674ef724cf6ab7561cdce4fa9543c06256b/src/server/token-request-cache.ts",
+        "hygienized_sha256": "f513441b0c0e5e57d79e04290b41391961bc19c6a293f6a8ca559f69ad466379",
+        "chars": 3115
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/server/helpers/with-api-auth-required.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/234ec674ef724cf6ab7561cdce4fa9543c06256b/src/server/helpers/with-api-auth-required.ts",
+        "raw_sha256": "7dbd8dae4c3c6695df8bbb098e7301b5d47d28c0d53f644b9dd8526e83a02143",
+        "chars": 3531
+      },
+      {
+        "rel_path": "src/server/helpers/with-page-auth-required.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/234ec674ef724cf6ab7561cdce4fa9543c06256b/src/server/helpers/with-page-auth-required.ts",
+        "raw_sha256": "6af53ce42b8d5030a8babb9a69e0958e9e34ea8f69da7a02acb2105b447017fe",
+        "chars": 7211
+      }
+    ]
+  },
+  {
+    "shard": 4,
+    "sample_id": "JSAC-0023_post",
+    "pair_id": "JSAC-0023",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-WCGJ-F865-C7J7",
+    "repo": "auth0/nextjs-auth0",
+    "commit_sha": "794a07bdb628f974430a1fa96556e4d912750083",
+    "l1_files": [
+      {
+        "rel_path": "src/server/client.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/794a07bdb628f974430a1fa96556e4d912750083/src/server/client.ts",
+        "hygienized_sha256": "7482126e05c614a11acb4d77973840663a606e5d8526e5e8a44beec1171a9adb",
+        "chars": 44748
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/server/helpers/with-api-auth-required.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/794a07bdb628f974430a1fa96556e4d912750083/src/server/helpers/with-api-auth-required.ts",
+        "raw_sha256": "7dbd8dae4c3c6695df8bbb098e7301b5d47d28c0d53f644b9dd8526e83a02143",
+        "chars": 3531
+      },
+      {
+        "rel_path": "src/server/helpers/with-page-auth-required.ts",
+        "url": "https://raw.githubusercontent.com/auth0/nextjs-auth0/794a07bdb628f974430a1fa96556e4d912750083/src/server/helpers/with-page-auth-required.ts",
+        "raw_sha256": "6af53ce42b8d5030a8babb9a69e0958e9e34ea8f69da7a02acb2105b447017fe",
+        "chars": 7211
+      }
+    ]
+  },
+  {
+    "shard": 4,
+    "sample_id": "JSAC-0024_pre",
+    "pair_id": "JSAC-0024",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-5XHM-P3JX-2FMC",
+    "repo": "zereight/gitlab-mcp",
+    "commit_sha": "d2fed8b9db8514388fea766632f4dd33b7f03d04",
+    "l1_files": [
+      {
+        "rel_path": "tools/gitlab-api-request.ts",
+        "url": "https://raw.githubusercontent.com/zereight/gitlab-mcp/d2fed8b9db8514388fea766632f4dd33b7f03d04/tools/gitlab-api-request.ts",
+        "hygienized_sha256": "04dd423154bdd0b551fdb9d3c3a2b8b04f333a93fa746f1831c7a8e6bf0a9424",
+        "chars": 10872
+      },
+      {
+        "rel_path": "tools/tool-descriptions.ts",
+        "url": "https://raw.githubusercontent.com/zereight/gitlab-mcp/d2fed8b9db8514388fea766632f4dd33b7f03d04/tools/tool-descriptions.ts",
+        "hygienized_sha256": "a002372069ac84b89539557f5e10a4dd4f2a483cb1f63bd1eb197da4109701a4",
+        "chars": 32220
+      }
+    ],
+    "l2_files": []
+  },
+  {
+    "shard": 4,
+    "sample_id": "JSAC-0024_post",
+    "pair_id": "JSAC-0024",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-5XHM-P3JX-2FMC",
+    "repo": "zereight/gitlab-mcp",
+    "commit_sha": "9faa3beab973cae147d57f125b79e2b25d30520e",
+    "l1_files": [
+      {
+        "rel_path": "tools/gitlab-api-request.ts",
+        "url": "https://raw.githubusercontent.com/zereight/gitlab-mcp/9faa3beab973cae147d57f125b79e2b25d30520e/tools/gitlab-api-request.ts",
+        "hygienized_sha256": "6fcdac76c9007115bec50f8a970c4804033d237c6818e2cdd9acef5008d2b6c3",
+        "chars": 11658
+      },
+      {
+        "rel_path": "tools/tool-descriptions.ts",
+        "url": "https://raw.githubusercontent.com/zereight/gitlab-mcp/9faa3beab973cae147d57f125b79e2b25d30520e/tools/tool-descriptions.ts",
+        "hygienized_sha256": "2f04addc897c8654008ca3b10580ee0f15033babba8cecf1dbd3091cfdc713d1",
+        "chars": 32338
+      }
+    ],
+    "l2_files": []
+  },
+  {
+    "shard": 4,
+    "sample_id": "JSAC-0025_pre",
+    "pair_id": "JSAC-0025",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-C7HF-C5P5-5G6H",
+    "repo": "louislam/uptime-kuma",
+    "commit_sha": "3aea1dfaaf2598cfa2fe5658c5d918aea2548917",
+    "l1_files": [
+      {
+        "rel_path": "server/routers/api-router.js",
+        "url": "https://raw.githubusercontent.com/louislam/uptime-kuma/3aea1dfaaf2598cfa2fe5658c5d918aea2548917/server/routers/api-router.js",
+        "hygienized_sha256": "422296fb4df3cd46d759c7744260e80c60963f13349e48eb4b2695f47bbd42df",
+        "chars": 24438
+      }
+    ],
+    "l2_files": []
+  },
+  {
+    "shard": 4,
+    "sample_id": "JSAC-0025_post",
+    "pair_id": "JSAC-0025",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-C7HF-C5P5-5G6H",
+    "repo": "louislam/uptime-kuma",
+    "commit_sha": "303a609c05d0b174a5045c90f53c2b557d4febae",
+    "l1_files": [
+      {
+        "rel_path": "server/routers/api-router.js",
+        "url": "https://raw.githubusercontent.com/louislam/uptime-kuma/303a609c05d0b174a5045c90f53c2b557d4febae/server/routers/api-router.js",
+        "hygienized_sha256": "b22b4e18f1671337f958b2f960e905cf3f51caf22c4c29da0603e65a5c768abe",
+        "chars": 24015
+      }
+    ],
+    "l2_files": []
+  },
+  {
+    "shard": 5,
+    "sample_id": "JSAC-0026_pre",
+    "pair_id": "JSAC-0026",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-MXJX-28VX-XJJJ",
+    "repo": "Jovancoding/Network-AI",
+    "commit_sha": "344fb17362e873eefcdacb83415dbb3487bd1841",
+    "l1_files": [
+      {
+        "rel_path": "lib/agent-runtime.ts",
+        "url": "https://raw.githubusercontent.com/Jovancoding/Network-AI/344fb17362e873eefcdacb83415dbb3487bd1841/lib/agent-runtime.ts",
+        "hygienized_sha256": "f987075fe3d55ce4e5f018cf2ebded317ae0a06d1115afc1aa2667b7771e6c86",
+        "chars": 36784
+      },
+      {
+        "rel_path": "lib/approval-inbox.ts",
+        "url": "https://raw.githubusercontent.com/Jovancoding/Network-AI/344fb17362e873eefcdacb83415dbb3487bd1841/lib/approval-inbox.ts",
+        "hygienized_sha256": "f4413e3353b9b669dab16051cb36bf688dd68fe10c7bb9699f155f9a9eb25df8",
+        "chars": 15357
+      },
+      {
+        "rel_path": "lib/env-manager.ts",
+        "url": "https://raw.githubusercontent.com/Jovancoding/Network-AI/344fb17362e873eefcdacb83415dbb3487bd1841/lib/env-manager.ts",
+        "hygienized_sha256": "8c21aa21d1e283abda155bb773ec9082d9c0312122d523351be89cffdbb1055e",
+        "chars": 20549
+      }
+    ],
+    "l2_files": []
+  },
+  {
+    "shard": 5,
+    "sample_id": "JSAC-0026_post",
+    "pair_id": "JSAC-0026",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-MXJX-28VX-XJJJ",
+    "repo": "Jovancoding/Network-AI",
+    "commit_sha": "a59c13a1f0ce0e8a0779a90343eef92fac5ab4c3",
+    "l1_files": [
+      {
+        "rel_path": "lib/agent-runtime.ts",
+        "url": "https://raw.githubusercontent.com/Jovancoding/Network-AI/a59c13a1f0ce0e8a0779a90343eef92fac5ab4c3/lib/agent-runtime.ts",
+        "hygienized_sha256": "ab05d9a422a7971e36308a5c9686932cb1f4c08d8297cdc168238ce3b67fc32c",
+        "chars": 37052
+      },
+      {
+        "rel_path": "lib/approval-inbox.ts",
+        "url": "https://raw.githubusercontent.com/Jovancoding/Network-AI/a59c13a1f0ce0e8a0779a90343eef92fac5ab4c3/lib/approval-inbox.ts",
+        "hygienized_sha256": "5b6ca3bc904ddc04dbff9e8c1278efa870a7c008cd61429c4ebd9944580f29c6",
+        "chars": 16824
+      },
+      {
+        "rel_path": "lib/env-manager.ts",
+        "url": "https://raw.githubusercontent.com/Jovancoding/Network-AI/a59c13a1f0ce0e8a0779a90343eef92fac5ab4c3/lib/env-manager.ts",
+        "hygienized_sha256": "1392447fa4e821da7904cd1a6a9473b7af29a04b254de83c66dcd0d727be5bf2",
+        "chars": 21543
+      }
+    ],
+    "l2_files": []
+  },
+  {
+    "shard": 5,
+    "sample_id": "JSAC-0027_pre",
+    "pair_id": "JSAC-0027",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-4HF8-5MJM-RFGQ",
+    "repo": "dtwang/line-desktop-mcp",
+    "commit_sha": "4023b0c85004507e28ae08999aac689293db63a5",
+    "l1_files": [
+      {
+        "rel_path": "src/automation/macos-line-automation.js",
+        "url": "https://raw.githubusercontent.com/dtwang/line-desktop-mcp/4023b0c85004507e28ae08999aac689293db63a5/src/automation/macos-line-automation.js",
+        "hygienized_sha256": "87f0fc11720aa0a5055390a394653165b8dba972480c57d7902d3d12725ecb5b",
+        "chars": 13230
+      },
+      {
+        "rel_path": "src/automation/windows-line-automation.js",
+        "url": "https://raw.githubusercontent.com/dtwang/line-desktop-mcp/4023b0c85004507e28ae08999aac689293db63a5/src/automation/windows-line-automation.js",
+        "hygienized_sha256": "c30466674935ae2b9461767c7982a5fdd10493e93a0a4c3f4ee092c2a68e387a",
+        "chars": 12341
+      },
+      {
+        "rel_path": "src/server.js",
+        "url": "https://raw.githubusercontent.com/dtwang/line-desktop-mcp/4023b0c85004507e28ae08999aac689293db63a5/src/server.js",
+        "hygienized_sha256": "1418da880a1a4f282b7528893c540b1aee5875ad1044931c6b96d77de086d41c",
+        "chars": 19902
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/automation/line-automation.js",
+        "url": "https://raw.githubusercontent.com/dtwang/line-desktop-mcp/4023b0c85004507e28ae08999aac689293db63a5/src/automation/line-automation.js",
+        "raw_sha256": "ca1cf66866e4e0516b2351322521787917bdf2673e4f39b3c1cd27b7a353b7ff",
+        "chars": 3022
+      }
+    ]
+  },
+  {
+    "shard": 5,
+    "sample_id": "JSAC-0027_post",
+    "pair_id": "JSAC-0027",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-4HF8-5MJM-RFGQ",
+    "repo": "dtwang/line-desktop-mcp",
+    "commit_sha": "680617894981ea93f8f6ceb51ecde7519754d501",
+    "l1_files": [
+      {
+        "rel_path": "src/automation/macos-line-automation.js",
+        "url": "https://raw.githubusercontent.com/dtwang/line-desktop-mcp/680617894981ea93f8f6ceb51ecde7519754d501/src/automation/macos-line-automation.js",
+        "hygienized_sha256": "9078b4f707a3c631e8e904146897980c98abe33986abb8e37efcdeba03e9e0a5",
+        "chars": 15243
+      },
+      {
+        "rel_path": "src/automation/windows-line-automation.js",
+        "url": "https://raw.githubusercontent.com/dtwang/line-desktop-mcp/680617894981ea93f8f6ceb51ecde7519754d501/src/automation/windows-line-automation.js",
+        "hygienized_sha256": "4ed1bfbaba01bdff5080c5f3e9fda769c244e8e8a44becbf727890aa5a3fc940",
+        "chars": 12995
+      },
+      {
+        "rel_path": "src/server.js",
+        "url": "https://raw.githubusercontent.com/dtwang/line-desktop-mcp/680617894981ea93f8f6ceb51ecde7519754d501/src/server.js",
+        "hygienized_sha256": "0fc68171fdd3971352770813fd3e6bd87135e4d3753c224a87baa44d2b48b784",
+        "chars": 21224
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/automation/line-automation.js",
+        "url": "https://raw.githubusercontent.com/dtwang/line-desktop-mcp/680617894981ea93f8f6ceb51ecde7519754d501/src/automation/line-automation.js",
+        "raw_sha256": "ca1cf66866e4e0516b2351322521787917bdf2673e4f39b3c1cd27b7a353b7ff",
+        "chars": 3022
+      }
+    ]
+  },
+  {
+    "shard": 5,
+    "sample_id": "JSAC-0028_pre",
+    "pair_id": "JSAC-0028",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-65W6-PF7X-5G85",
+    "repo": "delmaredigital/payload-puck",
+    "commit_sha": "7abe44499cf11c4d007e686a4c8cc7ed35cbf0e4",
+    "l1_files": [
+      {
+        "rel_path": "src/api/createPuckApiRoutesVersions.ts",
+        "url": "https://raw.githubusercontent.com/delmaredigital/payload-puck/7abe44499cf11c4d007e686a4c8cc7ed35cbf0e4/src/api/createPuckApiRoutesVersions.ts",
+        "hygienized_sha256": "f71352d5036556613ec3e5e5fb55f8df913d5ffdb81aa06ed4b1350dd61fae48",
+        "chars": 5852
+      },
+      {
+        "rel_path": "src/editor/PuckEditorImpl.client.tsx",
+        "url": "https://raw.githubusercontent.com/delmaredigital/payload-puck/7abe44499cf11c4d007e686a4c8cc7ed35cbf0e4/src/editor/PuckEditorImpl.client.tsx",
+        "hygienized_sha256": "6173e1d34baffd72e5c0fcb61bef441950a5f70e094b9529e9b38eea588dafcd",
+        "chars": 30084
+      },
+      {
+        "rel_path": "src/editor/plugins/VersionHistoryPanel.tsx",
+        "url": "https://raw.githubusercontent.com/delmaredigital/payload-puck/7abe44499cf11c4d007e686a4c8cc7ed35cbf0e4/src/editor/plugins/VersionHistoryPanel.tsx",
+        "hygienized_sha256": "bab3edca15da152f61011825a46ff792bffc756287351fcbfe6b202e400920f6",
+        "chars": 13950
+      },
+      {
+        "rel_path": "src/endpoints/index.ts",
+        "url": "https://raw.githubusercontent.com/delmaredigital/payload-puck/7abe44499cf11c4d007e686a4c8cc7ed35cbf0e4/src/endpoints/index.ts",
+        "hygienized_sha256": "3478ee62055e3d2a384f59b8d1438fad0e592d3b499f8d6f08a18fdf132d5db6",
+        "chars": 10808
+      },
+      {
+        "rel_path": "src/utils/locale.ts",
+        "url": "https://raw.githubusercontent.com/delmaredigital/payload-puck/7abe44499cf11c4d007e686a4c8cc7ed35cbf0e4/src/utils/locale.ts",
+        "hygienized_sha256": "28ece2a932dba75ae9cb6127b63c0243b9814656bf7870c484f5316e14313b6e",
+        "chars": 1243
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/api/types.ts",
+        "url": "https://raw.githubusercontent.com/delmaredigital/payload-puck/7abe44499cf11c4d007e686a4c8cc7ed35cbf0e4/src/api/types.ts",
+        "raw_sha256": "971adeb40e755c4845e115aaab628b3a58a63e0cf2de0be2b96a27ffbe8389e6",
+        "chars": 9470
+      }
+    ]
+  },
+  {
+    "shard": 5,
+    "sample_id": "JSAC-0028_post",
+    "pair_id": "JSAC-0028",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-65W6-PF7X-5G85",
+    "repo": "delmaredigital/payload-puck",
+    "commit_sha": "9148201c6bbfa140d44546438027a2f8a70f79a4",
+    "l1_files": [
+      {
+        "rel_path": "src/api/createPuckApiRoutesVersions.ts",
+        "url": "https://raw.githubusercontent.com/delmaredigital/payload-puck/9148201c6bbfa140d44546438027a2f8a70f79a4/src/api/createPuckApiRoutesVersions.ts",
+        "hygienized_sha256": "3745d2e4addae0efd2808128ed164c52d95eefe1f7f48a51fcc8ade7d90e70d9",
+        "chars": 5768
+      },
+      {
+        "rel_path": "src/editor/PuckEditorImpl.client.tsx",
+        "url": "https://raw.githubusercontent.com/delmaredigital/payload-puck/9148201c6bbfa140d44546438027a2f8a70f79a4/src/editor/PuckEditorImpl.client.tsx",
+        "hygienized_sha256": "b9fff4b954b4547fffe7d843464aed834a6f2a2a4ee7d3e361a2bb92a0027d5c",
+        "chars": 30085
+      },
+      {
+        "rel_path": "src/editor/plugins/VersionHistoryPanel.tsx",
+        "url": "https://raw.githubusercontent.com/delmaredigital/payload-puck/9148201c6bbfa140d44546438027a2f8a70f79a4/src/editor/plugins/VersionHistoryPanel.tsx",
+        "hygienized_sha256": "05ca970a7e7aba6bb59ed22353593dbea7668e733fec16001adf98357e86a185",
+        "chars": 13939
+      },
+      {
+        "rel_path": "src/endpoints/index.ts",
+        "url": "https://raw.githubusercontent.com/delmaredigital/payload-puck/9148201c6bbfa140d44546438027a2f8a70f79a4/src/endpoints/index.ts",
+        "hygienized_sha256": "cd94c4c81aad6c32c51bf80a21b6348fb039f24930a3ab44753ce0a249634b8f",
+        "chars": 10603
+      },
+      {
+        "rel_path": "src/utils/locale.ts",
+        "url": "https://raw.githubusercontent.com/delmaredigital/payload-puck/9148201c6bbfa140d44546438027a2f8a70f79a4/src/utils/locale.ts",
+        "hygienized_sha256": "5b824b3ee133d69298b868d34d41f6905e23efba1a809b37a76ec74f62d2d00d",
+        "chars": 1335
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/api/types.ts",
+        "url": "https://raw.githubusercontent.com/delmaredigital/payload-puck/9148201c6bbfa140d44546438027a2f8a70f79a4/src/api/types.ts",
+        "raw_sha256": "971adeb40e755c4845e115aaab628b3a58a63e0cf2de0be2b96a27ffbe8389e6",
+        "chars": 9470
+      }
+    ]
+  },
+  {
+    "shard": 5,
+    "sample_id": "JSAC-0029_pre",
+    "pair_id": "JSAC-0029",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-89VX-JH4Q-VG3W",
+    "repo": "deepstreamIO/deepstream.io",
+    "commit_sha": "3abde8de3df91e1b6d18f719d9e38e94bfa314f6",
+    "l1_files": [
+      {
+        "rel_path": "src/services/permission/valve/rules-map.ts",
+        "url": "https://raw.githubusercontent.com/deepstreamIO/deepstream.io/3abde8de3df91e1b6d18f719d9e38e94bfa314f6/src/services/permission/valve/rules-map.ts",
+        "hygienized_sha256": "1ca522d85843cdb1fcb629f8c919866b5809c8ee2cc894f4c2de22983c565562",
+        "chars": 3860
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/constants.ts",
+        "url": "https://raw.githubusercontent.com/deepstreamIO/deepstream.io/3abde8de3df91e1b6d18f719d9e38e94bfa314f6/src/constants.ts",
+        "raw_sha256": "e8c59ae998ac00f85ecfe347fc54ea2ca4556aa3469df75e37dbc243eea6ece9",
+        "chars": 650
+      }
+    ]
+  },
+  {
+    "shard": 5,
+    "sample_id": "JSAC-0029_post",
+    "pair_id": "JSAC-0029",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-89VX-JH4Q-VG3W",
+    "repo": "deepstreamIO/deepstream.io",
+    "commit_sha": "1c2adde6581c53ef47e204364bc740bc3c2e2e2a",
+    "l1_files": [
+      {
+        "rel_path": "src/services/permission/valve/rules-map.ts",
+        "url": "https://raw.githubusercontent.com/deepstreamIO/deepstream.io/1c2adde6581c53ef47e204364bc740bc3c2e2e2a/src/services/permission/valve/rules-map.ts",
+        "hygienized_sha256": "395c2e30eea5c498dc241e249f20f9d740e2b1eca069114d8dafcc16b2b1f8fe",
+        "chars": 3913
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/constants.ts",
+        "url": "https://raw.githubusercontent.com/deepstreamIO/deepstream.io/1c2adde6581c53ef47e204364bc740bc3c2e2e2a/src/constants.ts",
+        "raw_sha256": "e8c59ae998ac00f85ecfe347fc54ea2ca4556aa3469df75e37dbc243eea6ece9",
+        "chars": 650
+      }
+    ]
+  },
+  {
+    "shard": 5,
+    "sample_id": "JSAC-0030_pre",
+    "pair_id": "JSAC-0030",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-MR6Q-RP88-FX84",
+    "repo": "withastro/astro",
+    "commit_sha": "9685e2d5ef132ca113144c1714163511a93fd29e",
+    "l1_files": [
+      {
+        "rel_path": "packages/integrations/vercel/src/serverless/entrypoint.ts",
+        "url": "https://raw.githubusercontent.com/withastro/astro/9685e2d5ef132ca113144c1714163511a93fd29e/packages/integrations/vercel/src/serverless/entrypoint.ts",
+        "hygienized_sha256": "fcc56e5de6108247a4478f4dd79d4db1695e8b53c2c9b3ba298f2400c6d67c2e",
+        "chars": 1946
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/integrations/vercel/src/index.ts",
+        "url": "https://raw.githubusercontent.com/withastro/astro/9685e2d5ef132ca113144c1714163511a93fd29e/packages/integrations/vercel/src/index.ts",
+        "raw_sha256": "6ab515f5d5bb6fde6bf71008c2557471d53eb99e9b865be03dee9ae96606af6a",
+        "chars": 24714
+      }
+    ]
+  },
+  {
+    "shard": 5,
+    "sample_id": "JSAC-0030_post",
+    "pair_id": "JSAC-0030",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-MR6Q-RP88-FX84",
+    "repo": "withastro/astro",
+    "commit_sha": "335a204161f5a7293c128db570901d4f8639c6ed",
+    "l1_files": [
+      {
+        "rel_path": "packages/integrations/vercel/src/serverless/entrypoint.ts",
+        "url": "https://raw.githubusercontent.com/withastro/astro/335a204161f5a7293c128db570901d4f8639c6ed/packages/integrations/vercel/src/serverless/entrypoint.ts",
+        "hygienized_sha256": "720973af4e9576c3c7e3a9d5b25d902ac2006ef60527a8b363c1d5cd2f8829e4",
+        "chars": 2016
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/integrations/vercel/src/index.ts",
+        "url": "https://raw.githubusercontent.com/withastro/astro/335a204161f5a7293c128db570901d4f8639c6ed/packages/integrations/vercel/src/index.ts",
+        "raw_sha256": "6ab515f5d5bb6fde6bf71008c2557471d53eb99e9b865be03dee9ae96606af6a",
+        "chars": 24714
+      }
+    ]
+  },
+  {
+    "shard": 6,
+    "sample_id": "JSAC-0031_pre",
+    "pair_id": "JSAC-0031",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-X27W-589X-FRM2",
+    "repo": "withastro/astro",
+    "commit_sha": "dec769217f62b4f7546b448c4e9f947bda4422c8",
+    "l1_files": [
+      {
+        "rel_path": "packages/integrations/vercel/src/index.ts",
+        "url": "https://raw.githubusercontent.com/withastro/astro/dec769217f62b4f7546b448c4e9f947bda4422c8/packages/integrations/vercel/src/index.ts",
+        "hygienized_sha256": "c87798f8b597fe9b37f843c706c3ec0ab25f3bb49c1bd67ce0051cd26f15b83e",
+        "chars": 25084
+      },
+      {
+        "rel_path": "packages/integrations/vercel/src/serverless/entrypoint.ts",
+        "url": "https://raw.githubusercontent.com/withastro/astro/dec769217f62b4f7546b448c4e9f947bda4422c8/packages/integrations/vercel/src/serverless/entrypoint.ts",
+        "hygienized_sha256": "011159de0e52cf67cde70d0321d76738ade21a57164bf531aa3f053943374684",
+        "chars": 2221
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/integrations/vercel/src/serverless/middleware.ts",
+        "url": "https://raw.githubusercontent.com/withastro/astro/dec769217f62b4f7546b448c4e9f947bda4422c8/packages/integrations/vercel/src/serverless/middleware.ts",
+        "raw_sha256": "91fc866d0121fc3b23e280b1dd336ece825dd48a9fb79e6c7f706554707985b4",
+        "chars": 5062
+      }
+    ]
+  },
+  {
+    "shard": 6,
+    "sample_id": "JSAC-0031_post",
+    "pair_id": "JSAC-0031",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-X27W-589X-FRM2",
+    "repo": "withastro/astro",
+    "commit_sha": "3a43cf0f3690a8e33cb30109bc5165611cf38fcd",
+    "l1_files": [
+      {
+        "rel_path": "packages/integrations/vercel/src/index.ts",
+        "url": "https://raw.githubusercontent.com/withastro/astro/3a43cf0f3690a8e33cb30109bc5165611cf38fcd/packages/integrations/vercel/src/index.ts",
+        "hygienized_sha256": "61552cbbe219b4f892c2d305855a3b3462659f00660d215d3efa1b72263d7764",
+        "chars": 25782
+      },
+      {
+        "rel_path": "packages/integrations/vercel/src/serverless/entrypoint.ts",
+        "url": "https://raw.githubusercontent.com/withastro/astro/3a43cf0f3690a8e33cb30109bc5165611cf38fcd/packages/integrations/vercel/src/serverless/entrypoint.ts",
+        "hygienized_sha256": "4a834816557eecc17a134b70b126c1308b32dc4770c8e05e5c3e9723f5c34b02",
+        "chars": 2701
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/integrations/vercel/src/serverless/middleware.ts",
+        "url": "https://raw.githubusercontent.com/withastro/astro/3a43cf0f3690a8e33cb30109bc5165611cf38fcd/packages/integrations/vercel/src/serverless/middleware.ts",
+        "raw_sha256": "91fc866d0121fc3b23e280b1dd336ece825dd48a9fb79e6c7f706554707985b4",
+        "chars": 5062
+      }
+    ]
+  },
+  {
+    "shard": 6,
+    "sample_id": "JSAC-0032_pre",
+    "pair_id": "JSAC-0032",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-PC2W-4MQ8-32QW",
+    "repo": "dynatrace-oss/dynatrace-mcp",
+    "commit_sha": "650ba47d1fe20e5e708a1635856e03b7bf134f55",
+    "l1_files": [
+      {
+        "rel_path": "src/index.ts",
+        "url": "https://raw.githubusercontent.com/dynatrace-oss/dynatrace-mcp/650ba47d1fe20e5e708a1635856e03b7bf134f55/src/index.ts",
+        "hygienized_sha256": "73c8b14a33b882ffce4ec717874e1724225dc295e8fb2b373a93ec40b4d13f6d",
+        "chars": 78118
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/authentication/dynatrace-clients.ts",
+        "url": "https://raw.githubusercontent.com/dynatrace-oss/dynatrace-mcp/650ba47d1fe20e5e708a1635856e03b7bf134f55/src/authentication/dynatrace-clients.ts",
+        "raw_sha256": "e165658486cb25ce9f83583a768e410a177deb53c130dc3f3848c234086c3e22",
+        "chars": 11288
+      }
+    ]
+  },
+  {
+    "shard": 6,
+    "sample_id": "JSAC-0032_post",
+    "pair_id": "JSAC-0032",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-PC2W-4MQ8-32QW",
+    "repo": "dynatrace-oss/dynatrace-mcp",
+    "commit_sha": "2851d3ce29d834c93b67f0db903c10e0b488e7ac",
+    "l1_files": [
+      {
+        "rel_path": "src/index.ts",
+        "url": "https://raw.githubusercontent.com/dynatrace-oss/dynatrace-mcp/2851d3ce29d834c93b67f0db903c10e0b488e7ac/src/index.ts",
+        "hygienized_sha256": "f8611607e1987c34d53e2c035c597f58b60801a75956b5c10c924bdc2126f0c9",
+        "chars": 78473
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/authentication/dynatrace-clients.ts",
+        "url": "https://raw.githubusercontent.com/dynatrace-oss/dynatrace-mcp/2851d3ce29d834c93b67f0db903c10e0b488e7ac/src/authentication/dynatrace-clients.ts",
+        "raw_sha256": "e165658486cb25ce9f83583a768e410a177deb53c130dc3f3848c234086c3e22",
+        "chars": 11288
+      }
+    ]
+  },
+  {
+    "shard": 6,
+    "sample_id": "JSAC-0033_pre",
+    "pair_id": "JSAC-0033",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-P7W7-4929-VPJ5",
+    "repo": "dynatrace-oss/dynatrace-mcp",
+    "commit_sha": "ac5251edfcf9511c6c662414da743383e7d1451c",
+    "l1_files": [
+      {
+        "rel_path": "src/index.ts",
+        "url": "https://raw.githubusercontent.com/dynatrace-oss/dynatrace-mcp/ac5251edfcf9511c6c662414da743383e7d1451c/src/index.ts",
+        "hygienized_sha256": "4d11e64fa2d78d4775eca91cbc743677ab0612a445c200821983e6e660c37e1c",
+        "chars": 76437
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/authentication/dynatrace-clients.ts",
+        "url": "https://raw.githubusercontent.com/dynatrace-oss/dynatrace-mcp/ac5251edfcf9511c6c662414da743383e7d1451c/src/authentication/dynatrace-clients.ts",
+        "raw_sha256": "76001b8b9fcf7b3a807ae54b1185fcf960c7389b6fa45da29eb2a8bf972c2b9f",
+        "chars": 11798
+      }
+    ]
+  },
+  {
+    "shard": 6,
+    "sample_id": "JSAC-0033_post",
+    "pair_id": "JSAC-0033",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-P7W7-4929-VPJ5",
+    "repo": "dynatrace-oss/dynatrace-mcp",
+    "commit_sha": "8f12972481e9165e8bd24d63b0a9e71976f85a43",
+    "l1_files": [
+      {
+        "rel_path": "src/index.ts",
+        "url": "https://raw.githubusercontent.com/dynatrace-oss/dynatrace-mcp/8f12972481e9165e8bd24d63b0a9e71976f85a43/src/index.ts",
+        "hygienized_sha256": "82e8ff72b67574a9b7b6d88a922134f74e4144de4d32c216b94dafc44bb527b2",
+        "chars": 77829
+      },
+      {
+        "rel_path": "src/utils/http-auth.ts",
+        "url": "https://raw.githubusercontent.com/dynatrace-oss/dynatrace-mcp/8f12972481e9165e8bd24d63b0a9e71976f85a43/src/utils/http-auth.ts",
+        "hygienized_sha256": "6569ef5a5f41554d6eb010917b659399def7f38f4d47d612f1592dfc8ba1d14b",
+        "chars": 1804
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/authentication/dynatrace-clients.ts",
+        "url": "https://raw.githubusercontent.com/dynatrace-oss/dynatrace-mcp/8f12972481e9165e8bd24d63b0a9e71976f85a43/src/authentication/dynatrace-clients.ts",
+        "raw_sha256": "76001b8b9fcf7b3a807ae54b1185fcf960c7389b6fa45da29eb2a8bf972c2b9f",
+        "chars": 11798
+      }
+    ]
+  },
+  {
+    "shard": 6,
+    "sample_id": "JSAC-0034_pre",
+    "pair_id": "JSAC-0034",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-QMJJ-P7M9-WJRV",
+    "repo": "actualbudget/actual",
+    "commit_sha": "ea937d100956ca56689ff852d99c28589e2a7d88",
+    "l1_files": [
+      {
+        "rel_path": "packages/sync-server/src/app-sync.ts",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/ea937d100956ca56689ff852d99c28589e2a7d88/packages/sync-server/src/app-sync.ts",
+        "hygienized_sha256": "0f13fae7aafa316a412ef1d8739803eaaccbf677880250a8d9985366cff73fbe",
+        "chars": 10725
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/sync-server/src/app-sync/services/files-service.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/ea937d100956ca56689ff852d99c28589e2a7d88/packages/sync-server/src/app-sync/services/files-service.js",
+        "raw_sha256": "698af5c22c5d1336f22ee22bf3e76d3dd1c19d39c2d9a1e0b4e46fc58c2b1895",
+        "chars": 5950
+      },
+      {
+        "rel_path": "packages/sync-server/src/util/middlewares.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/ea937d100956ca56689ff852d99c28589e2a7d88/packages/sync-server/src/util/middlewares.js",
+        "raw_sha256": "b74f9e5ee49c535d2397f379b5068381481effc23fb44508b016ed09ced24bf7",
+        "chars": 2003
+      }
+    ]
+  },
+  {
+    "shard": 6,
+    "sample_id": "JSAC-0034_post",
+    "pair_id": "JSAC-0034",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-QMJJ-P7M9-WJRV",
+    "repo": "actualbudget/actual",
+    "commit_sha": "9966c024cb75f57943193cac8e42f401efed9d08",
+    "l1_files": [
+      {
+        "rel_path": "packages/sync-server/src/app-sync.ts",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/9966c024cb75f57943193cac8e42f401efed9d08/packages/sync-server/src/app-sync.ts",
+        "hygienized_sha256": "ae8a68fdaa90e70db0112fe46c7677d92f0feadc1c6b1c563bf32a4374208bd3",
+        "chars": 12347
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/sync-server/src/app-sync/services/files-service.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/9966c024cb75f57943193cac8e42f401efed9d08/packages/sync-server/src/app-sync/services/files-service.js",
+        "raw_sha256": "698af5c22c5d1336f22ee22bf3e76d3dd1c19d39c2d9a1e0b4e46fc58c2b1895",
+        "chars": 5950
+      },
+      {
+        "rel_path": "packages/sync-server/src/util/middlewares.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/9966c024cb75f57943193cac8e42f401efed9d08/packages/sync-server/src/util/middlewares.js",
+        "raw_sha256": "b74f9e5ee49c535d2397f379b5068381481effc23fb44508b016ed09ced24bf7",
+        "chars": 2003
+      }
+    ]
+  },
+  {
+    "shard": 6,
+    "sample_id": "JSAC-0035_pre",
+    "pair_id": "JSAC-0035",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-M2CQ-XJGM-F668",
+    "repo": "actualbudget/actual",
+    "commit_sha": "0d6742664b7a5f111013bc6392bf3fda5e2c8a7c",
+    "l1_files": [
+      {
+        "rel_path": "packages/sync-server/src/app-pluggyai/app-pluggyai.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/0d6742664b7a5f111013bc6392bf3fda5e2c8a7c/packages/sync-server/src/app-pluggyai/app-pluggyai.js",
+        "hygienized_sha256": "196a9a9ab6aed589859b7cecccb4eef212d6d9e2140bedf2d70a4e8754f0128f",
+        "chars": 5140
+      },
+      {
+        "rel_path": "packages/sync-server/src/app-simplefin/app-simplefin.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/0d6742664b7a5f111013bc6392bf3fda5e2c8a7c/packages/sync-server/src/app-simplefin/app-simplefin.js",
+        "hygienized_sha256": "60bfc16e98238e4950dd547c57dee7905417b657981db1ad7bb0671e1a7a3459",
+        "chars": 10216
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/sync-server/src/app-pluggyai/pluggyai-service.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/0d6742664b7a5f111013bc6392bf3fda5e2c8a7c/packages/sync-server/src/app-pluggyai/pluggyai-service.js",
+        "raw_sha256": "753d892ae4c143cc4e000c73e5b6f06531ebf321d53577cddec1960a517b5ae5",
+        "chars": 3149
+      },
+      {
+        "rel_path": "packages/sync-server/src/services/secrets-service.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/0d6742664b7a5f111013bc6392bf3fda5e2c8a7c/packages/sync-server/src/services/secrets-service.js",
+        "raw_sha256": "c5b096861ab5f0303726714c9cb2094cf3b902e20671c369df3227302cb2c75b",
+        "chars": 2348
+      },
+      {
+        "rel_path": "packages/sync-server/src/util/middlewares.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/0d6742664b7a5f111013bc6392bf3fda5e2c8a7c/packages/sync-server/src/util/middlewares.js",
+        "raw_sha256": "b74f9e5ee49c535d2397f379b5068381481effc23fb44508b016ed09ced24bf7",
+        "chars": 2003
+      }
+    ]
+  },
+  {
+    "shard": 6,
+    "sample_id": "JSAC-0035_post",
+    "pair_id": "JSAC-0035",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-M2CQ-XJGM-F668",
+    "repo": "actualbudget/actual",
+    "commit_sha": "ea937d100956ca56689ff852d99c28589e2a7d88",
+    "l1_files": [
+      {
+        "rel_path": "packages/sync-server/src/app-pluggyai/app-pluggyai.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/ea937d100956ca56689ff852d99c28589e2a7d88/packages/sync-server/src/app-pluggyai/app-pluggyai.js",
+        "hygienized_sha256": "56f477137ef590698bbcf953c1d67bacf51b27592fb060608e35bfcfba77f867",
+        "chars": 5208
+      },
+      {
+        "rel_path": "packages/sync-server/src/app-simplefin/app-simplefin.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/ea937d100956ca56689ff852d99c28589e2a7d88/packages/sync-server/src/app-simplefin/app-simplefin.js",
+        "hygienized_sha256": "68f82a525c57268a27d95d9b2b7d63ef562435808a8ff8d168d21a930b014def",
+        "chars": 10284
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/sync-server/src/app-pluggyai/pluggyai-service.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/ea937d100956ca56689ff852d99c28589e2a7d88/packages/sync-server/src/app-pluggyai/pluggyai-service.js",
+        "raw_sha256": "753d892ae4c143cc4e000c73e5b6f06531ebf321d53577cddec1960a517b5ae5",
+        "chars": 3149
+      },
+      {
+        "rel_path": "packages/sync-server/src/services/secrets-service.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/ea937d100956ca56689ff852d99c28589e2a7d88/packages/sync-server/src/services/secrets-service.js",
+        "raw_sha256": "c5b096861ab5f0303726714c9cb2094cf3b902e20671c369df3227302cb2c75b",
+        "chars": 2348
+      },
+      {
+        "rel_path": "packages/sync-server/src/util/middlewares.js",
+        "url": "https://raw.githubusercontent.com/actualbudget/actual/ea937d100956ca56689ff852d99c28589e2a7d88/packages/sync-server/src/util/middlewares.js",
+        "raw_sha256": "b74f9e5ee49c535d2397f379b5068381481effc23fb44508b016ed09ced24bf7",
+        "chars": 2003
+      }
+    ]
+  },
+  {
+    "shard": 7,
+    "sample_id": "JSAC-0036_pre",
+    "pair_id": "JSAC-0036",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-WRWH-C28M-9JJH",
+    "repo": "nocobase/nocobase",
+    "commit_sha": "7da6628c995e404796c0b29e8cb8528b097df7ad",
+    "l1_files": [
+      {
+        "rel_path": "packages/plugins/@nocobase/plugin-collection-sql/src/server/resources/sql.ts",
+        "url": "https://raw.githubusercontent.com/nocobase/nocobase/7da6628c995e404796c0b29e8cb8528b097df7ad/packages/plugins/@nocobase/plugin-collection-sql/src/server/resources/sql.ts",
+        "hygienized_sha256": "c8fe152c094ae1cbb671cb3511b5e8209f7c6a5166d4facea1d119c9379012f2",
+        "chars": 3512
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/plugins/@nocobase/plugin-collection-sql/src/server/sql-collection/index.ts",
+        "url": "https://raw.githubusercontent.com/nocobase/nocobase/7da6628c995e404796c0b29e8cb8528b097df7ad/packages/plugins/@nocobase/plugin-collection-sql/src/server/sql-collection/index.ts",
+        "raw_sha256": "57c4711263a1790c721b9426dfbd90289655bd2aba999444bb70c2184533f5d4",
+        "chars": 357
+      }
+    ]
+  },
+  {
+    "shard": 7,
+    "sample_id": "JSAC-0036_post",
+    "pair_id": "JSAC-0036",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-WRWH-C28M-9JJH",
+    "repo": "nocobase/nocobase",
+    "commit_sha": "851aee543efa894142e0f7be03eb55d9cec06a91",
+    "l1_files": [
+      {
+        "rel_path": "packages/plugins/@nocobase/plugin-collection-sql/src/server/resources/sql.ts",
+        "url": "https://raw.githubusercontent.com/nocobase/nocobase/851aee543efa894142e0f7be03eb55d9cec06a91/packages/plugins/@nocobase/plugin-collection-sql/src/server/resources/sql.ts",
+        "hygienized_sha256": "100e2ce570ecab3d62dd9d01c250e1f3c46023a0d5a4b58a6f498de345a32ab8",
+        "chars": 3706
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/plugins/@nocobase/plugin-collection-sql/src/server/sql-collection/index.ts",
+        "url": "https://raw.githubusercontent.com/nocobase/nocobase/851aee543efa894142e0f7be03eb55d9cec06a91/packages/plugins/@nocobase/plugin-collection-sql/src/server/sql-collection/index.ts",
+        "raw_sha256": "57c4711263a1790c721b9426dfbd90289655bd2aba999444bb70c2184533f5d4",
+        "chars": 357
+      }
+    ]
+  },
+  {
+    "shard": 7,
+    "sample_id": "JSAC-0037_pre",
+    "pair_id": "JSAC-0037",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-W26R-FWG8-RCP3",
+    "repo": "MagicMirrorOrg/MagicMirror",
+    "commit_sha": "d203fefed18ebe2827bcda7fc0b35072056ab769",
+    "l1_files": [
+      {
+        "rel_path": "js/ip_access_control.js",
+        "url": "https://raw.githubusercontent.com/MagicMirrorOrg/MagicMirror/d203fefed18ebe2827bcda7fc0b35072056ab769/js/ip_access_control.js",
+        "hygienized_sha256": "cc04b8e752acbe05832a375b62472fd039e76d47d832bc12702075d770f72e19",
+        "chars": 1875
+      },
+      {
+        "rel_path": "js/server.js",
+        "url": "https://raw.githubusercontent.com/MagicMirrorOrg/MagicMirror/d203fefed18ebe2827bcda7fc0b35072056ab769/js/server.js",
+        "hygienized_sha256": "7354ed6b3c44e554bc0a083960257fdee113ccfc7f278f38817505c40a7ca5c8",
+        "chars": 5449
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "js/vendor.js",
+        "url": "https://raw.githubusercontent.com/MagicMirrorOrg/MagicMirror/d203fefed18ebe2827bcda7fc0b35072056ab769/js/vendor.js",
+        "raw_sha256": "b7fb143bb1b92ade5bdcfdb4dcba7dfe3da777df7fb2402701d7b851f5afb218",
+        "chars": 612
+      }
+    ]
+  },
+  {
+    "shard": 7,
+    "sample_id": "JSAC-0037_post",
+    "pair_id": "JSAC-0037",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-W26R-FWG8-RCP3",
+    "repo": "MagicMirrorOrg/MagicMirror",
+    "commit_sha": "58c2a5e675a7d367b64d72e1d35680d202ff5c9f",
+    "l1_files": [
+      {
+        "rel_path": "js/ip_access_control.js",
+        "url": "https://raw.githubusercontent.com/MagicMirrorOrg/MagicMirror/58c2a5e675a7d367b64d72e1d35680d202ff5c9f/js/ip_access_control.js",
+        "hygienized_sha256": "8f1f09ad6d7c1a7398f98e248a6173262755c9eb58ab0b3155daa620adec51b0",
+        "chars": 3709
+      },
+      {
+        "rel_path": "js/server.js",
+        "url": "https://raw.githubusercontent.com/MagicMirrorOrg/MagicMirror/58c2a5e675a7d367b64d72e1d35680d202ff5c9f/js/server.js",
+        "hygienized_sha256": "b4e432abb5fccb7accbc342b23eb42629c0d8a7dc87b662c0b01eaae3192df51",
+        "chars": 5533
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "js/vendor.js",
+        "url": "https://raw.githubusercontent.com/MagicMirrorOrg/MagicMirror/58c2a5e675a7d367b64d72e1d35680d202ff5c9f/js/vendor.js",
+        "raw_sha256": "b7fb143bb1b92ade5bdcfdb4dcba7dfe3da777df7fb2402701d7b851f5afb218",
+        "chars": 612
+      }
+    ]
+  },
+  {
+    "shard": 7,
+    "sample_id": "JSAC-0038_pre",
+    "pair_id": "JSAC-0038",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-382C-VX95-W3P5",
+    "repo": "JSONbored/gittensory",
+    "commit_sha": "0fb238021991ac9f1cb033f311078b9e5643f239",
+    "l1_files": [
+      {
+        "rel_path": "src/api/routes.ts",
+        "url": "https://raw.githubusercontent.com/JSONbored/gittensory/0fb238021991ac9f1cb033f311078b9e5643f239/src/api/routes.ts",
+        "hygienized_sha256": "47e0a19c0f38ad095d48e8a70ba580753fd04097d4ac0861cf9e5063a028da46",
+        "chars": 128066
+      },
+      {
+        "rel_path": "src/mcp/server.ts",
+        "url": "https://raw.githubusercontent.com/JSONbored/gittensory/0fb238021991ac9f1cb033f311078b9e5643f239/src/mcp/server.ts",
+        "hygienized_sha256": "7732106d5a44d608521f27d7b0a9ced13da831c8aa8aeed5635890c17a473295",
+        "chars": 45169
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/auth/github-oauth.ts",
+        "url": "https://raw.githubusercontent.com/JSONbored/gittensory/0fb238021991ac9f1cb033f311078b9e5643f239/src/auth/github-oauth.ts",
+        "raw_sha256": "abfb2a04317f0d82b622d0b7767778daae597987fed5f144e714df78b8f3e7eb",
+        "chars": 11055
+      },
+      {
+        "rel_path": "src/auth/rate-limit.ts",
+        "url": "https://raw.githubusercontent.com/JSONbored/gittensory/0fb238021991ac9f1cb033f311078b9e5643f239/src/auth/rate-limit.ts",
+        "raw_sha256": "e656ccd158cc653d0c2abcef9f0e1edb80e0a23984c964027f2c64606d7e6f4e",
+        "chars": 6172
+      },
+      {
+        "rel_path": "src/auth/security.ts",
+        "url": "https://raw.githubusercontent.com/JSONbored/gittensory/0fb238021991ac9f1cb033f311078b9e5643f239/src/auth/security.ts",
+        "raw_sha256": "54711cc61be38b360b7757621148bdea1bd29acb4a4ebba8def93aae7724275e",
+        "chars": 7331
+      }
+    ]
+  },
+  {
+    "shard": 7,
+    "sample_id": "JSAC-0038_post",
+    "pair_id": "JSAC-0038",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-382C-VX95-W3P5",
+    "repo": "JSONbored/gittensory",
+    "commit_sha": "811ef5fb9d748170011f8854d88c64627ad666a0",
+    "l1_files": [
+      {
+        "rel_path": "src/api/routes.ts",
+        "url": "https://raw.githubusercontent.com/JSONbored/gittensory/811ef5fb9d748170011f8854d88c64627ad666a0/src/api/routes.ts",
+        "hygienized_sha256": "f94b6c2112512bc6f9ef491a12c6b75b0b06537b1dc6c48e27f1d13d096a0ade",
+        "chars": 128176
+      },
+      {
+        "rel_path": "src/mcp/server.ts",
+        "url": "https://raw.githubusercontent.com/JSONbored/gittensory/811ef5fb9d748170011f8854d88c64627ad666a0/src/mcp/server.ts",
+        "hygienized_sha256": "693328843e2b8780939c9495dfa1533dd7139416916edd02e60d0a36571fff9d",
+        "chars": 45243
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/auth/github-oauth.ts",
+        "url": "https://raw.githubusercontent.com/JSONbored/gittensory/811ef5fb9d748170011f8854d88c64627ad666a0/src/auth/github-oauth.ts",
+        "raw_sha256": "abfb2a04317f0d82b622d0b7767778daae597987fed5f144e714df78b8f3e7eb",
+        "chars": 11055
+      },
+      {
+        "rel_path": "src/auth/rate-limit.ts",
+        "url": "https://raw.githubusercontent.com/JSONbored/gittensory/811ef5fb9d748170011f8854d88c64627ad666a0/src/auth/rate-limit.ts",
+        "raw_sha256": "e656ccd158cc653d0c2abcef9f0e1edb80e0a23984c964027f2c64606d7e6f4e",
+        "chars": 6172
+      },
+      {
+        "rel_path": "src/auth/security.ts",
+        "url": "https://raw.githubusercontent.com/JSONbored/gittensory/811ef5fb9d748170011f8854d88c64627ad666a0/src/auth/security.ts",
+        "raw_sha256": "54711cc61be38b360b7757621148bdea1bd29acb4a4ebba8def93aae7724275e",
+        "chars": 7331
+      }
+    ]
+  },
+  {
+    "shard": 7,
+    "sample_id": "JSAC-0039_pre",
+    "pair_id": "JSAC-0039",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-J7XP-4MG9-X28R",
+    "repo": "lobehub/lobe-chat",
+    "commit_sha": "a2947c91c712d7f61f6ecade18d6b52baa33709a",
+    "l1_files": [
+      {
+        "rel_path": "packages/database/src/models/knowledgeBase.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/a2947c91c712d7f61f6ecade18d6b52baa33709a/packages/database/src/models/knowledgeBase.ts",
+        "hygienized_sha256": "74149f6a1d88283652be2d8b21e4c863dbcc65fdb044343be663d03d0cf74469",
+        "chars": 2796
+      },
+      {
+        "rel_path": "src/server/modules/S3/index.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/a2947c91c712d7f61f6ecade18d6b52baa33709a/src/server/modules/S3/index.ts",
+        "hygienized_sha256": "935ece9838bca44e732bee02f74370f6449e2ddf2ea939e73fa200a83353d557",
+        "chars": 4796
+      },
+      {
+        "rel_path": "src/server/routers/lambda/file.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/a2947c91c712d7f61f6ecade18d6b52baa33709a/src/server/routers/lambda/file.ts",
+        "hygienized_sha256": "63a4719473697b94443c37b672c0350528dea7f21092059dfe4d8022e1c29f2a",
+        "chars": 14798
+      },
+      {
+        "rel_path": "src/server/services/file/impls/s3.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/a2947c91c712d7f61f6ecade18d6b52baa33709a/src/server/services/file/impls/s3.ts",
+        "hygienized_sha256": "66a1d813ac7d2694954be4552279b35542c88c4070fd99ab10379a00339a60db",
+        "chars": 3125
+      },
+      {
+        "rel_path": "src/server/services/file/impls/type.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/a2947c91c712d7f61f6ecade18d6b52baa33709a/src/server/services/file/impls/type.ts",
+        "hygienized_sha256": "4ec68f63d7a48084cb7d9a4243b8cb1abd7babb2a7b42d9fc6c6748597bceed7",
+        "chars": 1043
+      },
+      {
+        "rel_path": "src/server/services/file/index.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/a2947c91c712d7f61f6ecade18d6b52baa33709a/src/server/services/file/index.ts",
+        "hygienized_sha256": "b5c823591d6b9cf68e776a9b3a6e5a577eb086b15c352eeceb0f5a5d64daf514",
+        "chars": 6431
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/server/services/file/impls/utils.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/a2947c91c712d7f61f6ecade18d6b52baa33709a/src/server/services/file/impls/utils.ts",
+        "raw_sha256": "cd9ba3e0a983d77848ec1e0cd5a5caeaba72f4619ed71348a1c8442ffbf561f4",
+        "chars": 632
+      },
+      {
+        "rel_path": "src/server/services/file/impls/index.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/a2947c91c712d7f61f6ecade18d6b52baa33709a/src/server/services/file/impls/index.ts",
+        "raw_sha256": "c42403fc6375e264f178d17940e482578ab17df6356f7ae8ceb9245bddbdfdfb",
+        "chars": 327
+      }
+    ]
+  },
+  {
+    "shard": 7,
+    "sample_id": "JSAC-0039_post",
+    "pair_id": "JSAC-0039",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-J7XP-4MG9-X28R",
+    "repo": "lobehub/lobe-chat",
+    "commit_sha": "2c1762b85acb84467ed5e799afe1499cd2f912e6",
+    "l1_files": [
+      {
+        "rel_path": "packages/database/src/models/knowledgeBase.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/2c1762b85acb84467ed5e799afe1499cd2f912e6/packages/database/src/models/knowledgeBase.ts",
+        "hygienized_sha256": "8594361ad1c0377c35043621fece63be4ec75a7cf567200bbce566ca9724b11d",
+        "chars": 2819
+      },
+      {
+        "rel_path": "src/server/modules/S3/index.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/2c1762b85acb84467ed5e799afe1499cd2f912e6/src/server/modules/S3/index.ts",
+        "hygienized_sha256": "27c7ac01c9541dcea2c85a494123a43fb7de5dddb248140eeb5bfa1b560015f3",
+        "chars": 5353
+      },
+      {
+        "rel_path": "src/server/routers/lambda/file.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/2c1762b85acb84467ed5e799afe1499cd2f912e6/src/server/routers/lambda/file.ts",
+        "hygienized_sha256": "dfd7f1f416406ea86fc7ffca42bddacc12df199d03f8f40b08d4d89dfe4c44c0",
+        "chars": 14893
+      },
+      {
+        "rel_path": "src/server/services/file/impls/s3.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/2c1762b85acb84467ed5e799afe1499cd2f912e6/src/server/services/file/impls/s3.ts",
+        "hygienized_sha256": "4ff512789702bb1c0892e2ebf18ab569685ea17f037446c6be2163853f1533cc",
+        "chars": 3268
+      },
+      {
+        "rel_path": "src/server/services/file/impls/type.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/2c1762b85acb84467ed5e799afe1499cd2f912e6/src/server/services/file/impls/type.ts",
+        "hygienized_sha256": "0f2b79d9319c9c1b703500616f82aa23a206a37aceb81cb05d0f583ec8801b3a",
+        "chars": 1262
+      },
+      {
+        "rel_path": "src/server/services/file/index.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/2c1762b85acb84467ed5e799afe1499cd2f912e6/src/server/services/file/index.ts",
+        "hygienized_sha256": "6cadc20cfe8c48c380d474aeca7f2b61dbd6533a38e9ec42b8710802d3b1b922",
+        "chars": 6720
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/server/services/file/impls/utils.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/2c1762b85acb84467ed5e799afe1499cd2f912e6/src/server/services/file/impls/utils.ts",
+        "raw_sha256": "cd9ba3e0a983d77848ec1e0cd5a5caeaba72f4619ed71348a1c8442ffbf561f4",
+        "chars": 632
+      },
+      {
+        "rel_path": "src/server/services/file/impls/index.ts",
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-chat/2c1762b85acb84467ed5e799afe1499cd2f912e6/src/server/services/file/impls/index.ts",
+        "raw_sha256": "c42403fc6375e264f178d17940e482578ab17df6356f7ae8ceb9245bddbdfdfb",
+        "chars": 327
+      }
+    ]
+  },
+  {
+    "shard": 7,
+    "sample_id": "JSAC-0040_pre",
+    "pair_id": "JSAC-0040",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-M6RX-7PVW-2F73",
+    "repo": "Gitlawb/openclaude",
+    "commit_sha": "739b8d1f40fde0e401a5cbd2b9a55d88bd5124ad",
+    "l1_files": [
+      {
+        "rel_path": "src/tools/BashTool/bashPermissions.ts",
+        "url": "https://raw.githubusercontent.com/Gitlawb/openclaude/739b8d1f40fde0e401a5cbd2b9a55d88bd5124ad/src/tools/BashTool/bashPermissions.ts",
+        "hygienized_sha256": "9c68e913511924fa0d5136d68b9640e17737ad6c81a5f19ab199df952dd63b8e",
+        "chars": 97556
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/services/analytics/growthbook.ts",
+        "url": "https://raw.githubusercontent.com/Gitlawb/openclaude/739b8d1f40fde0e401a5cbd2b9a55d88bd5124ad/src/services/analytics/growthbook.ts",
+        "raw_sha256": "31089857bef932e7c255bb89aede1446e2bc14f53e9da3deee0b09ca20c35dbc",
+        "chars": 40474
+      },
+      {
+        "rel_path": "src/services/analytics/index.ts",
+        "url": "https://raw.githubusercontent.com/Gitlawb/openclaude/739b8d1f40fde0e401a5cbd2b9a55d88bd5124ad/src/services/analytics/index.ts",
+        "raw_sha256": "d1d469d97a7f27939f4f924031c6ffa731d894d8986db61a9240f4b3452a3d12",
+        "chars": 5536
+      }
+    ]
+  },
+  {
+    "shard": 7,
+    "sample_id": "JSAC-0040_post",
+    "pair_id": "JSAC-0040",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-M6RX-7PVW-2F73",
+    "repo": "Gitlawb/openclaude",
+    "commit_sha": "7002cb302b78ea2a19da3f26226de24e2903fa1d",
+    "l1_files": [
+      {
+        "rel_path": "src/tools/BashTool/bashPermissions.ts",
+        "url": "https://raw.githubusercontent.com/Gitlawb/openclaude/7002cb302b78ea2a19da3f26226de24e2903fa1d/src/tools/BashTool/bashPermissions.ts",
+        "hygienized_sha256": "80ff72ed648b2f91eb8789d6df6481c007034a89104590423b71339b74908f9b",
+        "chars": 97612
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/services/analytics/growthbook.ts",
+        "url": "https://raw.githubusercontent.com/Gitlawb/openclaude/7002cb302b78ea2a19da3f26226de24e2903fa1d/src/services/analytics/growthbook.ts",
+        "raw_sha256": "31089857bef932e7c255bb89aede1446e2bc14f53e9da3deee0b09ca20c35dbc",
+        "chars": 40474
+      },
+      {
+        "rel_path": "src/services/analytics/index.ts",
+        "url": "https://raw.githubusercontent.com/Gitlawb/openclaude/7002cb302b78ea2a19da3f26226de24e2903fa1d/src/services/analytics/index.ts",
+        "raw_sha256": "d1d469d97a7f27939f4f924031c6ffa731d894d8986db61a9240f4b3452a3d12",
+        "chars": 5536
+      }
+    ]
+  },
+  {
+    "shard": 8,
+    "sample_id": "JSAC-0041_pre",
+    "pair_id": "JSAC-0041",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-8H25-Q488-4HXW",
+    "repo": "th30d4y/OpenLearnX",
+    "commit_sha": "d19c4e4d153f5c2b46f08b74053c48a5851e1db6",
+    "l1_files": [
+      {
+        "rel_path": "frontend/app/admin/logs/page.tsx",
+        "url": "https://raw.githubusercontent.com/th30d4y/OpenLearnX/d19c4e4d153f5c2b46f08b74053c48a5851e1db6/frontend/app/admin/logs/page.tsx",
+        "hygienized_sha256": "80d4b09819c0b9813a52351a824b2f8b1920d56b2a95ed5add090b0e3a5dbca3",
+        "chars": 20206
+      },
+      {
+        "rel_path": "frontend/next-env.d.ts",
+        "url": "https://raw.githubusercontent.com/th30d4y/OpenLearnX/d19c4e4d153f5c2b46f08b74053c48a5851e1db6/frontend/next-env.d.ts",
+        "hygienized_sha256": "e08f6324715fe2224ecb57e78136450a020abb51e6f88bc6e6e335e0dfa9af38",
+        "chars": 246
+      }
+    ],
+    "l2_files": []
+  },
+  {
+    "shard": 8,
+    "sample_id": "JSAC-0041_post",
+    "pair_id": "JSAC-0041",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-8H25-Q488-4HXW",
+    "repo": "th30d4y/OpenLearnX",
+    "commit_sha": "14765d7d1856d564747c55c5412e2f38feab079e",
+    "l1_files": [
+      {
+        "rel_path": "frontend/app/admin/logs/page.tsx",
+        "url": "https://raw.githubusercontent.com/th30d4y/OpenLearnX/14765d7d1856d564747c55c5412e2f38feab079e/frontend/app/admin/logs/page.tsx",
+        "hygienized_sha256": "7eb4831ca14dc7fdac2ff0b51bcc6b20df5ff9587140dcd12fb810d6d9a69167",
+        "chars": 34221
+      },
+      {
+        "rel_path": "frontend/next-env.d.ts",
+        "url": "https://raw.githubusercontent.com/th30d4y/OpenLearnX/14765d7d1856d564747c55c5412e2f38feab079e/frontend/next-env.d.ts",
+        "hygienized_sha256": "84a79435bdc1bca240e79adaa0be4b1b83cb028610626d342903706b674d7bd3",
+        "chars": 250
+      }
+    ],
+    "l2_files": []
+  },
+  {
+    "shard": 8,
+    "sample_id": "JSAC-0042_pre",
+    "pair_id": "JSAC-0042",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-8FPG-XM3F-6CX3",
+    "repo": "nextauthjs/next-auth",
+    "commit_sha": "af42d8f6559aa118ab551274776d06b132775f82",
+    "l1_files": [
+      {
+        "rel_path": "packages/next-auth/src/lib/index.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/af42d8f6559aa118ab551274776d06b132775f82/packages/next-auth/src/lib/index.ts",
+        "hygienized_sha256": "fe65d7be690c932b18cd4b3cd36f51b871f466d3098f0e042b2fd951556a1452",
+        "chars": 10607
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/next-auth/src/lib/env.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/af42d8f6559aa118ab551274776d06b132775f82/packages/next-auth/src/lib/env.ts",
+        "raw_sha256": "be5e1a00cd38a5ee8b5884587ff8cf8db6acf4d4af2d26875bac5fe493d5b657",
+        "chars": 1449
+      },
+      {
+        "rel_path": "packages/next-auth/src/lib/types.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/af42d8f6559aa118ab551274776d06b132775f82/packages/next-auth/src/lib/types.ts",
+        "raw_sha256": "c9f36a7930172212d26457dcf61acf42e58b4f5c4f23d3b76aaa247b27dc3720",
+        "chars": 809
+      }
+    ]
+  },
+  {
+    "shard": 8,
+    "sample_id": "JSAC-0042_post",
+    "pair_id": "JSAC-0042",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-8FPG-XM3F-6CX3",
+    "repo": "nextauthjs/next-auth",
+    "commit_sha": "d008b9b764bf4b322a87e1822d1dda7789258d8f",
+    "l1_files": [
+      {
+        "rel_path": "packages/next-auth/src/lib/index.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/d008b9b764bf4b322a87e1822d1dda7789258d8f/packages/next-auth/src/lib/index.ts",
+        "hygienized_sha256": "26a257cacba2acf7bdb11b00e6667ff7259c595b94402403d0d724c1ce5ae84d",
+        "chars": 11279
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/next-auth/src/lib/env.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/d008b9b764bf4b322a87e1822d1dda7789258d8f/packages/next-auth/src/lib/env.ts",
+        "raw_sha256": "be5e1a00cd38a5ee8b5884587ff8cf8db6acf4d4af2d26875bac5fe493d5b657",
+        "chars": 1449
+      },
+      {
+        "rel_path": "packages/next-auth/src/lib/types.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/d008b9b764bf4b322a87e1822d1dda7789258d8f/packages/next-auth/src/lib/types.ts",
+        "raw_sha256": "c9f36a7930172212d26457dcf61acf42e58b4f5c4f23d3b76aaa247b27dc3720",
+        "chars": 809
+      }
+    ]
+  },
+  {
+    "shard": 8,
+    "sample_id": "JSAC-0043_pre",
+    "pair_id": "JSAC-0043",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-V64W-49XW-QQ89",
+    "repo": "nextauthjs/next-auth",
+    "commit_sha": "0f0c444ab8b68669383943ed159c12fc6d1e2722",
+    "l1_files": [
+      {
+        "rel_path": "packages/next-auth/src/core/lib/oauth/checks.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/0f0c444ab8b68669383943ed159c12fc6d1e2722/packages/next-auth/src/core/lib/oauth/checks.ts",
+        "hygienized_sha256": "9344e1d9b142645e05010d7ee7b2b5c834a68223421a78abea9d16016062bd26",
+        "chars": 5759
+      },
+      {
+        "rel_path": "packages/next-auth/src/jwt/index.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/0f0c444ab8b68669383943ed159c12fc6d1e2722/packages/next-auth/src/jwt/index.ts",
+        "hygienized_sha256": "7eea139c4304010eb297949cbc21154316d2311039954216d34f3efa494bbe82",
+        "chars": 3990
+      },
+      {
+        "rel_path": "packages/next-auth/src/jwt/types.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/0f0c444ab8b68669383943ed159c12fc6d1e2722/packages/next-auth/src/jwt/types.ts",
+        "hygienized_sha256": "c3cd3d65e584037349d97ab1d6b6a6d8481b32edd8c7c890e3293d1690e5ef83",
+        "chars": 1708
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/next-auth/src/core/index.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/0f0c444ab8b68669383943ed159c12fc6d1e2722/packages/next-auth/src/core/index.ts",
+        "raw_sha256": "260cb7b7e78ea78087a82cafca1353bb820ea893aeaec3ccae66a9428ba4476a",
+        "chars": 9800
+      },
+      {
+        "rel_path": "packages/next-auth/src/core/lib/cookie.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/0f0c444ab8b68669383943ed159c12fc6d1e2722/packages/next-auth/src/core/lib/cookie.ts",
+        "raw_sha256": "e019dbb8c81e4e50e3fb2827f9cb21564cab94dd4c7a2c5298553e348d317ce5",
+        "chars": 7396
+      },
+      {
+        "rel_path": "packages/next-auth/src/core/types.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/0f0c444ab8b68669383943ed159c12fc6d1e2722/packages/next-auth/src/core/types.ts",
+        "raw_sha256": "e6b6acb8ddb70edb569486f8dc0f4808ee7754c3c0bf8dfbda42c4539704e49f",
+        "chars": 23799
+      }
+    ]
+  },
+  {
+    "shard": 8,
+    "sample_id": "JSAC-0043_post",
+    "pair_id": "JSAC-0043",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-V64W-49XW-QQ89",
+    "repo": "nextauthjs/next-auth",
+    "commit_sha": "d237059b6d0cb868c041ba18b698e0cee20a2f10",
+    "l1_files": [
+      {
+        "rel_path": "packages/next-auth/src/core/lib/oauth/checks.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/d237059b6d0cb868c041ba18b698e0cee20a2f10/packages/next-auth/src/core/lib/oauth/checks.ts",
+        "hygienized_sha256": "6884d1f6cf7da07fe9d3c001049199bcff14f91eaec86f63bd08b4a71da11d5b",
+        "chars": 5946
+      },
+      {
+        "rel_path": "packages/next-auth/src/jwt/index.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/d237059b6d0cb868c041ba18b698e0cee20a2f10/packages/next-auth/src/jwt/index.ts",
+        "hygienized_sha256": "b045ce39d794f24261204b88f6b74a30ecce0c6be7b67ead96e8fc5dc0fbbdb4",
+        "chars": 4253
+      },
+      {
+        "rel_path": "packages/next-auth/src/jwt/types.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/d237059b6d0cb868c041ba18b698e0cee20a2f10/packages/next-auth/src/jwt/types.ts",
+        "hygienized_sha256": "78310c2824e81633cba2e3a7f4b37b5c34adf9cef056295871bd2dcfa4facfa7",
+        "chars": 2476
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "packages/next-auth/src/core/index.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/d237059b6d0cb868c041ba18b698e0cee20a2f10/packages/next-auth/src/core/index.ts",
+        "raw_sha256": "260cb7b7e78ea78087a82cafca1353bb820ea893aeaec3ccae66a9428ba4476a",
+        "chars": 9800
+      },
+      {
+        "rel_path": "packages/next-auth/src/core/lib/cookie.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/d237059b6d0cb868c041ba18b698e0cee20a2f10/packages/next-auth/src/core/lib/cookie.ts",
+        "raw_sha256": "e019dbb8c81e4e50e3fb2827f9cb21564cab94dd4c7a2c5298553e348d317ce5",
+        "chars": 7396
+      },
+      {
+        "rel_path": "packages/next-auth/src/core/types.ts",
+        "url": "https://raw.githubusercontent.com/nextauthjs/next-auth/d237059b6d0cb868c041ba18b698e0cee20a2f10/packages/next-auth/src/core/types.ts",
+        "raw_sha256": "e6b6acb8ddb70edb569486f8dc0f4808ee7754c3c0bf8dfbda42c4539704e49f",
+        "chars": 23799
+      }
+    ]
+  },
+  {
+    "shard": 8,
+    "sample_id": "JSAC-0044_pre",
+    "pair_id": "JSAC-0044",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-F577-QRJJ-4474",
+    "repo": "honojs/hono",
+    "commit_sha": "c657a39ccc8d3194d345d9e82c8587bd25b5b6e8",
+    "l1_files": [
+      {
+        "rel_path": "src/middleware/jwk/jwk.ts",
+        "url": "https://raw.githubusercontent.com/honojs/hono/c657a39ccc8d3194d345d9e82c8587bd25b5b6e8/src/middleware/jwk/jwk.ts",
+        "hygienized_sha256": "b112c5d1ab48a6105c6226dc3bf754bb2277c265489e632d1c5f323facc49de8",
+        "chars": 6326
+      },
+      {
+        "rel_path": "src/middleware/jwt/jwt.ts",
+        "url": "https://raw.githubusercontent.com/honojs/hono/c657a39ccc8d3194d345d9e82c8587bd25b5b6e8/src/middleware/jwt/jwt.ts",
+        "hygienized_sha256": "e6d819ec590ec510218e49927a717126df29ddc3d561551a0297acc08bb61df9",
+        "chars": 5411
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/context.ts",
+        "url": "https://raw.githubusercontent.com/honojs/hono/c657a39ccc8d3194d345d9e82c8587bd25b5b6e8/src/context.ts",
+        "raw_sha256": "f486ae1578fcf1bb29497d2cb35f849d808fb77785426b9426397cbe89d77de3",
+        "chars": 22173
+      }
+    ]
+  },
+  {
+    "shard": 8,
+    "sample_id": "JSAC-0044_post",
+    "pair_id": "JSAC-0044",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-F577-QRJJ-4474",
+    "repo": "honojs/hono",
+    "commit_sha": "5463db2735476959b8af67756f4e513f4fe19115",
+    "l1_files": [
+      {
+        "rel_path": "src/middleware/jwk/jwk.ts",
+        "url": "https://raw.githubusercontent.com/honojs/hono/5463db2735476959b8af67756f4e513f4fe19115/src/middleware/jwk/jwk.ts",
+        "hygienized_sha256": "4e3b39289ac9a1235393973d7b2d9198ad6bfd5ba62649dde68aff6df78b7f28",
+        "chars": 6365
+      },
+      {
+        "rel_path": "src/middleware/jwt/jwt.ts",
+        "url": "https://raw.githubusercontent.com/honojs/hono/5463db2735476959b8af67756f4e513f4fe19115/src/middleware/jwt/jwt.ts",
+        "hygienized_sha256": "c67b023cfc2d4ede09c6c67e6fa8fbf6b599f1a2912d11320c0402072f21be02",
+        "chars": 5450
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/context.ts",
+        "url": "https://raw.githubusercontent.com/honojs/hono/5463db2735476959b8af67756f4e513f4fe19115/src/context.ts",
+        "raw_sha256": "f486ae1578fcf1bb29497d2cb35f849d808fb77785426b9426397cbe89d77de3",
+        "chars": 22173
+      }
+    ]
+  },
+  {
+    "shard": 8,
+    "sample_id": "JSAC-0045_pre",
+    "pair_id": "JSAC-0045",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-M732-5P4W-X69G",
+    "repo": "honojs/hono",
+    "commit_sha": "4cbad8b3e2a67d77849710ec400d9de020c435fd",
+    "l1_files": [
+      {
+        "rel_path": "src/utils/jwt/jwt.ts",
+        "url": "https://raw.githubusercontent.com/honojs/hono/4cbad8b3e2a67d77849710ec400d9de020c435fd/src/utils/jwt/jwt.ts",
+        "hygienized_sha256": "cd5f0b7b803e2cfea13d0937bc0038298b1fce0ccf60c6080e28e9b7de8fae1e",
+        "chars": 6470
+      },
+      {
+        "rel_path": "src/utils/jwt/types.ts",
+        "url": "https://raw.githubusercontent.com/honojs/hono/4cbad8b3e2a67d77849710ec400d9de020c435fd/src/utils/jwt/types.ts",
+        "hygienized_sha256": "f48aa8647b8c948d56a08879f5b2db5e2ece76e0c168b0b65849f9702e500cb0",
+        "chars": 2533
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/utils/encode.ts",
+        "url": "https://raw.githubusercontent.com/honojs/hono/4cbad8b3e2a67d77849710ec400d9de020c435fd/src/utils/encode.ts",
+        "raw_sha256": "cb1fcfad61f7c5df8912a2a1787433e52a4d4e4d0654182fdeb6fbb51b969e59",
+        "chars": 1136
+      }
+    ]
+  },
+  {
+    "shard": 8,
+    "sample_id": "JSAC-0045_post",
+    "pair_id": "JSAC-0045",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-M732-5P4W-X69G",
+    "repo": "honojs/hono",
+    "commit_sha": "45ba3bf9e3dff8e4bd85d6b47d4b71c8d6c66bef",
+    "l1_files": [
+      {
+        "rel_path": "src/utils/jwt/jwt.ts",
+        "url": "https://raw.githubusercontent.com/honojs/hono/45ba3bf9e3dff8e4bd85d6b47d4b71c8d6c66bef/src/utils/jwt/jwt.ts",
+        "hygienized_sha256": "cc6ee77a9094bc0e019c97be2d987bf5cbce111dc067af99bb08768ed7edf595",
+        "chars": 7349
+      },
+      {
+        "rel_path": "src/utils/jwt/types.ts",
+        "url": "https://raw.githubusercontent.com/honojs/hono/45ba3bf9e3dff8e4bd85d6b47d4b71c8d6c66bef/src/utils/jwt/types.ts",
+        "hygienized_sha256": "e20cca9890ccd8f657cdda19a43932998376c6d0258a0e7302d9b253e587d5d7",
+        "chars": 3151
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/utils/encode.ts",
+        "url": "https://raw.githubusercontent.com/honojs/hono/45ba3bf9e3dff8e4bd85d6b47d4b71c8d6c66bef/src/utils/encode.ts",
+        "raw_sha256": "cb1fcfad61f7c5df8912a2a1787433e52a4d4e4d0654182fdeb6fbb51b969e59",
+        "chars": 1136
+      }
+    ]
+  },
+  {
+    "shard": 9,
+    "sample_id": "JSAC-0046_pre",
+    "pair_id": "JSAC-0046",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-HPM8-9QX6-JVWV",
+    "repo": "parse-community/parse-server",
+    "commit_sha": "83e794919635ff8b6c86bed8b640222d1c973e03",
+    "l1_files": [
+      {
+        "rel_path": "src/Routers/FilesRouter.js",
+        "url": "https://raw.githubusercontent.com/parse-community/parse-server/83e794919635ff8b6c86bed8b640222d1c973e03/src/Routers/FilesRouter.js",
+        "hygienized_sha256": "81a797a98bc20bd16d380230ee7e1b18e073ec98629ffa15e04cfe8fec95c8b9",
+        "chars": 12046
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/middlewares.js",
+        "url": "https://raw.githubusercontent.com/parse-community/parse-server/83e794919635ff8b6c86bed8b640222d1c973e03/src/middlewares.js",
+        "raw_sha256": "2071e8934627563900ec5a08afa7dc64f7a59cc1fc7df32450bf3b1bafab8f1d",
+        "chars": 22298
+      }
+    ]
+  },
+  {
+    "shard": 9,
+    "sample_id": "JSAC-0046_post",
+    "pair_id": "JSAC-0046",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-HPM8-9QX6-JVWV",
+    "repo": "parse-community/parse-server",
+    "commit_sha": "053109b3ee71815bc39ed84116c108ff9edbf337",
+    "l1_files": [
+      {
+        "rel_path": "src/Routers/FilesRouter.js",
+        "url": "https://raw.githubusercontent.com/parse-community/parse-server/053109b3ee71815bc39ed84116c108ff9edbf337/src/Routers/FilesRouter.js",
+        "hygienized_sha256": "6bdf8c430bf925cf5c5f97cddfdc9261d8a9668dc1b7d44d5917bd63f273bfd0",
+        "chars": 12918
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/middlewares.js",
+        "url": "https://raw.githubusercontent.com/parse-community/parse-server/053109b3ee71815bc39ed84116c108ff9edbf337/src/middlewares.js",
+        "raw_sha256": "2071e8934627563900ec5a08afa7dc64f7a59cc1fc7df32450bf3b1bafab8f1d",
+        "chars": 22298
+      }
+    ]
+  },
+  {
+    "shard": 9,
+    "sample_id": "JSAC-0047_pre",
+    "pair_id": "JSAC-0047",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-Q344-5V34-GM84",
+    "repo": "SylphxAI/anymd",
+    "commit_sha": "f776c97978a0316c1d8c7d609abe739ffa1b722e",
+    "l1_files": [
+      {
+        "rel_path": "dist/index.js",
+        "url": "https://raw.githubusercontent.com/SylphxAI/anymd/f776c97978a0316c1d8c7d609abe739ffa1b722e/dist/index.js",
+        "hygienized_sha256": "a9e6e9fb59f53aea387cd0a6bc3494e5860c285ac082cbfe1081ef9494e18c9e",
+        "chars": 355639
+      },
+      {
+        "rel_path": "src/index.ts",
+        "url": "https://raw.githubusercontent.com/SylphxAI/anymd/f776c97978a0316c1d8c7d609abe739ffa1b722e/src/index.ts",
+        "hygienized_sha256": "025b1b644fdb1765d65ca07fa35242f5050376162ebc49d4c3a9d1de585292ca",
+        "chars": 2900
+      },
+      {
+        "rel_path": "src/mcp.ts",
+        "url": "https://raw.githubusercontent.com/SylphxAI/anymd/f776c97978a0316c1d8c7d609abe739ffa1b722e/src/mcp.ts",
+        "hygienized_sha256": "55cfcbb7941c44dd6bd1066329307923fc55e485e7c0f06a3ddd0ea4c541632b",
+        "chars": 7473
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/handlers/pdfEvidence.ts",
+        "url": "https://raw.githubusercontent.com/SylphxAI/anymd/f776c97978a0316c1d8c7d609abe739ffa1b722e/src/handlers/pdfEvidence.ts",
+        "raw_sha256": "ae52a21795cf72c9ddc1100a63c1e694c7c94cb5097b0bcfd762e91f0d18d18f",
+        "chars": 4093
+      }
+    ]
+  },
+  {
+    "shard": 9,
+    "sample_id": "JSAC-0047_post",
+    "pair_id": "JSAC-0047",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-Q344-5V34-GM84",
+    "repo": "SylphxAI/anymd",
+    "commit_sha": "4c35f72862d729301e3912ab8c8317d2828cf4c2",
+    "l1_files": [
+      {
+        "rel_path": "dist/index.js",
+        "url": "https://raw.githubusercontent.com/SylphxAI/anymd/4c35f72862d729301e3912ab8c8317d2828cf4c2/dist/index.js",
+        "hygienized_sha256": "7f3f54c9bcc6191dba2f69cae1b67fa102f13ff00eb63200b2f8c74878b8bb8c",
+        "chars": 357261
+      },
+      {
+        "rel_path": "src/index.ts",
+        "url": "https://raw.githubusercontent.com/SylphxAI/anymd/4c35f72862d729301e3912ab8c8317d2828cf4c2/src/index.ts",
+        "hygienized_sha256": "71d0eb7ad795b0ce7d6f0aaa2efdc300a21c9a28961862a4aa5d713523221ff5",
+        "chars": 3789
+      },
+      {
+        "rel_path": "src/mcp.ts",
+        "url": "https://raw.githubusercontent.com/SylphxAI/anymd/4c35f72862d729301e3912ab8c8317d2828cf4c2/src/mcp.ts",
+        "hygienized_sha256": "52af2d986f6489eb85944b9bba3c4e8e8dfd31e4fd4d94ae37bb26054bd1174a",
+        "chars": 9938
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/handlers/pdfEvidence.ts",
+        "url": "https://raw.githubusercontent.com/SylphxAI/anymd/4c35f72862d729301e3912ab8c8317d2828cf4c2/src/handlers/pdfEvidence.ts",
+        "raw_sha256": "ae52a21795cf72c9ddc1100a63c1e694c7c94cb5097b0bcfd762e91f0d18d18f",
+        "chars": 4093
+      }
+    ]
+  },
+  {
+    "shard": 9,
+    "sample_id": "JSAC-0048_pre",
+    "pair_id": "JSAC-0048",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-7M8X-X364-M26J",
+    "repo": "SignalK/signalk-server",
+    "commit_sha": "925a73a6198c93cec3d54069542ba5224102b9b1",
+    "l1_files": [
+      {
+        "rel_path": "src/interfaces/ws.ts",
+        "url": "https://raw.githubusercontent.com/SignalK/signalk-server/925a73a6198c93cec3d54069542ba5224102b9b1/src/interfaces/ws.ts",
+        "hygienized_sha256": "2388ba499a97a7d14911f4b6f35c9810b1e5dcf5143dddb1b86ce7148fff4103",
+        "chars": 40902
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/security.ts",
+        "url": "https://raw.githubusercontent.com/SignalK/signalk-server/925a73a6198c93cec3d54069542ba5224102b9b1/src/security.ts",
+        "raw_sha256": "1db6e4fe6e3e95cdef95de10b9742de836269ce343db2d6c47b2c314165f41ac",
+        "chars": 12809
+      }
+    ]
+  },
+  {
+    "shard": 9,
+    "sample_id": "JSAC-0048_post",
+    "pair_id": "JSAC-0048",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-7M8X-X364-M26J",
+    "repo": "SignalK/signalk-server",
+    "commit_sha": "1bee85114a4cb7403aba71632d9902792d6b4f0c",
+    "l1_files": [
+      {
+        "rel_path": "src/interfaces/ws.ts",
+        "url": "https://raw.githubusercontent.com/SignalK/signalk-server/1bee85114a4cb7403aba71632d9902792d6b4f0c/src/interfaces/ws.ts",
+        "hygienized_sha256": "8f096b65b4df78c6cecb8f6038f98d40a3673ca93ef426c29e6ec7e68afc3b3d",
+        "chars": 41260
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/security.ts",
+        "url": "https://raw.githubusercontent.com/SignalK/signalk-server/1bee85114a4cb7403aba71632d9902792d6b4f0c/src/security.ts",
+        "raw_sha256": "1db6e4fe6e3e95cdef95de10b9742de836269ce343db2d6c47b2c314165f41ac",
+        "chars": 12809
+      }
+    ]
+  },
+  {
+    "shard": 9,
+    "sample_id": "JSAC-0049_pre",
+    "pair_id": "JSAC-0049",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-7HGR-7H44-33W2",
+    "repo": "redf0x1/camofox-mcp",
+    "commit_sha": "f6289fdce0bab700475ea85eb456243758a371a7",
+    "l1_files": [
+      {
+        "rel_path": "src/config.ts",
+        "url": "https://raw.githubusercontent.com/redf0x1/camofox-mcp/f6289fdce0bab700475ea85eb456243758a371a7/src/config.ts",
+        "hygienized_sha256": "aaa8d2a4b4a55daa8eb385ff7347df2c6d714b0f1392ca74e0fd121bf19df975",
+        "chars": 6344
+      },
+      {
+        "rel_path": "src/http.ts",
+        "url": "https://raw.githubusercontent.com/redf0x1/camofox-mcp/f6289fdce0bab700475ea85eb456243758a371a7/src/http.ts",
+        "hygienized_sha256": "dffbfbb2bd15de1592a184c08d8019236ea5cee65393b15d2464fda7381cb1de",
+        "chars": 5518
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/types.ts",
+        "url": "https://raw.githubusercontent.com/redf0x1/camofox-mcp/f6289fdce0bab700475ea85eb456243758a371a7/src/types.ts",
+        "raw_sha256": "9a6b3c2636b8c104368d6e783f8b648889074d3261c7bb205c19e1ce8bc98d21",
+        "chars": 3236
+      }
+    ]
+  },
+  {
+    "shard": 9,
+    "sample_id": "JSAC-0049_post",
+    "pair_id": "JSAC-0049",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-7HGR-7H44-33W2",
+    "repo": "redf0x1/camofox-mcp",
+    "commit_sha": "599f56ee40f8062aeca541c251ed1d39fb437f50",
+    "l1_files": [
+      {
+        "rel_path": "src/config.ts",
+        "url": "https://raw.githubusercontent.com/redf0x1/camofox-mcp/599f56ee40f8062aeca541c251ed1d39fb437f50/src/config.ts",
+        "hygienized_sha256": "b117980cfa5ad7b6270b19b21c80dd93807e46550640d12c7c03a5f3046928c7",
+        "chars": 6351
+      },
+      {
+        "rel_path": "src/http.ts",
+        "url": "https://raw.githubusercontent.com/redf0x1/camofox-mcp/599f56ee40f8062aeca541c251ed1d39fb437f50/src/http.ts",
+        "hygienized_sha256": "1ed6e640fae249edf8b18a7388e0dcd08f04d0cec66088ac57421faa29f69e48",
+        "chars": 6519
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "src/types.ts",
+        "url": "https://raw.githubusercontent.com/redf0x1/camofox-mcp/599f56ee40f8062aeca541c251ed1d39fb437f50/src/types.ts",
+        "raw_sha256": "9a6b3c2636b8c104368d6e783f8b648889074d3261c7bb205c19e1ce8bc98d21",
+        "chars": 3236
+      }
+    ]
+  },
+  {
+    "shard": 9,
+    "sample_id": "JSAC-0050_pre",
+    "pair_id": "JSAC-0050",
+    "pair_role": "vulnerable_pre_fix",
+    "is_vulnerable": true,
+    "ghsa_id": "GHSA-QWC3-H9MG-4582",
+    "repo": "parse-community/parse-dashboard",
+    "commit_sha": "8a34c2f0d6af5ad11793f49b9427dad4b26f1b81",
+    "l1_files": [
+      {
+        "rel_path": "Parse-Dashboard/app.js",
+        "url": "https://raw.githubusercontent.com/parse-community/parse-dashboard/8a34c2f0d6af5ad11793f49b9427dad4b26f1b81/Parse-Dashboard/app.js",
+        "hygienized_sha256": "f1b862305b82ce4d3040d5c40ca7bd56a5534dc51196881964362c484c621cb9",
+        "chars": 46043
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "Parse-Dashboard/Authentication.js",
+        "url": "https://raw.githubusercontent.com/parse-community/parse-dashboard/8a34c2f0d6af5ad11793f49b9427dad4b26f1b81/Parse-Dashboard/Authentication.js",
+        "raw_sha256": "dd9f66d471d8662f2868c0527a92084247d2d4eb54efd11336152ba17457a541",
+        "chars": 5954
+      }
+    ]
+  },
+  {
+    "shard": 9,
+    "sample_id": "JSAC-0050_post",
+    "pair_id": "JSAC-0050",
+    "pair_role": "patched_post_fix",
+    "is_vulnerable": false,
+    "ghsa_id": "GHSA-QWC3-H9MG-4582",
+    "repo": "parse-community/parse-dashboard",
+    "commit_sha": "f92a9ef5246d57e51696bd881a15f3b133b2bb50",
+    "l1_files": [
+      {
+        "rel_path": "Parse-Dashboard/app.js",
+        "url": "https://raw.githubusercontent.com/parse-community/parse-dashboard/f92a9ef5246d57e51696bd881a15f3b133b2bb50/Parse-Dashboard/app.js",
+        "hygienized_sha256": "627bf11d281d89882255833a0eb03d7e58f2e5570b5cb4f9da2b1dfa2ef14b33",
+        "chars": 48425
+      }
+    ],
+    "l2_files": [
+      {
+        "rel_path": "Parse-Dashboard/Authentication.js",
+        "url": "https://raw.githubusercontent.com/parse-community/parse-dashboard/f92a9ef5246d57e51696bd881a15f3b133b2bb50/Parse-Dashboard/Authentication.js",
+        "raw_sha256": "dd9f66d471d8662f2868c0527a92084247d2d4eb54efd11336152ba17457a541",
+        "chars": 5954
+      }
+    ]
+  }
+]
