@@ -1,0 +1,87 @@
+name: AC Gold Test 50-Pair Full-Repository Static Rerun
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: Run pair 0 smoke or all 50 pairs on unmodified full repositories
+        type: choice
+        required: true
+        default: full
+        options:
+          - smoke
+          - full
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      pairs: ${{ steps.pairs.outputs.pairs }}
+    steps:
+      - id: pairs
+        env:
+          RUN_SCOPE: ${{ inputs.scope }}
+        shell: bash
+        run: |
+          if [ "$RUN_SCOPE" = "smoke" ]; then
+            echo 'pairs=[0]' >> "$GITHUB_OUTPUT"
+          else
+            echo 'pairs=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49]' >> "$GITHUB_OUTPUT"
+          fi
+
+  scan:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        pair: ${{ fromJSON(needs.plan.outputs.pairs) }}
+    name: AC50-FullRepo-Pair-${{ matrix.pair }}
+    env:
+      SEMGREP_SEND_METRICS: 'off'
+      SEMGREP_ENABLE_VERSION_CHECK: '0'
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install CodeQL 2.27.5 + Semgrep 1.186.0 + Bearer CLI
+        shell: bash
+        run: |
+          set -euo pipefail
+          # 1. CodeQL CLI 2.27.5 (exact SHA-256 locked)
+          curl --fail --location --retry 3 --output codeql.zip \
+            https://github.com/github/codeql-cli-binaries/releases/download/v2.27.5/codeql-linux64.zip
+          echo '9026c01f4aa4ccd66fe734c8fe037e7a03aecfe151f681760922c304dda14208  codeql.zip' | sha256sum --check
+          unzip -q codeql.zip -d tools
+          echo "$GITHUB_WORKSPACE/tools/codeql" >> "$GITHUB_PATH"
+
+          # 2. Semgrep CE 1.186.0
+          python -m pip install --disable-pip-version-check 'semgrep==1.186.0'
+
+          # 3. Bearer CLI (official open-source Linux binary)
+          curl -sfL https://raw.githubusercontent.com/Bearer/bearer/main/contrib/install.sh | sh -s -- -b "$GITHUB_WORKSPACE/tools/bin"
+          echo "$GITHUB_WORKSPACE/tools/bin" >> "$GITHUB_PATH"
+
+      - name: Download CodeQL JS queries pack (2.5.2)
+        run: codeql pack download codeql/javascript-queries@2.5.2
+
+      - name: Run 3 SAST tools on unmodified full repository pair ${{ matrix.pair }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python ac_fullrepo_runner.py --tasks ac50_tasks.json --pair-index "${{ matrix.pair }}" --out-dir static_results
+
+      - name: Upload pair JSON results, including partial checkpoints
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ac50-fullrepo-pair-${{ matrix.pair }}
+          path: static_results/ac50_static_*.json
+          retention-days: 30
+          if-no-files-found: warn
